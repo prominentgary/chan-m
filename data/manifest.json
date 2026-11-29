@@ -12,7 +12,7 @@
         "day",
         "week"
       ],
-      "a0Period": "1m",
+      "a0Period": "day",
       "presets": [
         {
           "id": "default",
@@ -36,10 +36,14 @@
         "day",
         "week"
       ],
-      "a0Period": "1m",
+      "a0Period": "day",
       "presets": [
         {
           "id": "default",
+          "name": ""
+        },
+        {
+          "id": "preset_hk04i5jn",
           "name": ""
         }
       ]
@@ -53,12 +57,17 @@
         "15m",
         "30m",
         "60m",
-        "day"
+        "day",
+        "week"
       ],
-      "a0Period": "1m",
+      "a0Period": "day",
       "presets": [
         {
           "id": "default",
+          "name": ""
+        },
+        {
+          "id": "preset_pt00ci61",
           "name": ""
         }
       ]
