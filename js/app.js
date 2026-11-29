@@ -1,6 +1,6 @@
 // app.js —— Chan-M 入口：一键导入站点全部画线，按「证券 → 周期」展示，联网算力
 // 注意：所有 import 路径均带版本号，每次发布新版本时请同步修改 html/js/sw 中的版本号
-import { fetchBars, fetchRealtimeMulti, formatTime, formatPrice, isETF, resolveCode, fetchMarketBreadth, fetchMarketAmount, US_INDEX_LIST, fetchUsIndexQuotes, fetchUsIndexIntraday } from './fetcher.js?v=20261106a';
+import { fetchBars, fetchRealtimeMulti, formatTime, formatPrice, isETF, resolveCode, fetchMarketBreadth, fetchMarketAmount, US_INDEX_LIST, fetchUsIndexQuotes, fetchUsIndexIntraday } from './fetcher.js?v=20261129a';
 import { computeMACD } from './macd.js?v=20260725f';
 import { buildQuadBrief, pickQuadLevels } from './quad_brief.js?v=20261025a';
 import { computeHideBefore, computeHideBeforeDetail, visibleSegsOf, visibleZsOf, getHigherPeriod } from './hide.js?v=20261104a';
@@ -4926,7 +4926,9 @@ const BREADTH_MS_IDLE = 300000;
 
 // 首屏快照：涨跌分布要拉全量 A 股（约 59 个分页请求），刷新后必然有等待。
 // 把上次结果落 localStorage，刷新时先同步出图，再后台拉最新值覆盖。
-const BREADTH_SNAPSHOT_KEY = 'chanm_market_snapshot';
+// 分档结构变更时换 key（v2 = 按 5%/10% 分档，去掉涨停/跌停单独成柱），
+// 否则旧快照里的旧档位会先渲染一次。
+const BREADTH_SNAPSHOT_KEY = 'chanm_market_snapshot_v2';
 const BREADTH_SNAPSHOT_TTL = 30 * 60 * 1000; // 超过 30 分钟的快照不用于首屏，避免展示过时数据
 
 // 两路各自记录成功时间：某项长期失败时，不会因为另一项更新而延长它的有效期

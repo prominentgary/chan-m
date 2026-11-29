@@ -211,8 +211,9 @@ export function formatPrice(code, price) {
 // 说明：push2ex 的 getTopicZDFenBu 返回的是一份更新不及时/口径不同的快照，
 // 与东财行情页上的实时涨跌分布对不上（实测收盘时 涨家数 4716 vs 4869），故不用它。
 // 这里按东财行情页的口径自己统计：拉全量 A 股（约 5900 只，100 只/页，并发 10），
-// 只取 f3（涨跌幅%）分档；涨停/跌停数取东财涨停池/跌停池的 tc（与图上「涨停/跌停」一致）。
-// 分档（与东财 9 根柱一致）：涨停 / 5%以上 / 1-5% / 0-1% / 平盘 / 0-1% / 1-5% / 5%以下 / 跌停
+// 只取 f3（涨跌幅%）分档，不再单列涨停/跌停。
+// 分档（9 根柱）：≥10% / 5-10% / 1-5% / 0-1% / 平盘 / 0~-1% / -1~-5% / -5~-10% / ≤-10%
+// 边界口径：恰好 ±5%、±10% 计入更极端的档（主板 10cm 涨停/跌停即归入 ≥10% / ≤-10%）
 const A_SHARE_FS = 'm:0+t:6,m:0+t:80,m:1+t:2,m:1+t:23,m:0+t:81+s:2048';
 // 注意：clist 的 pz 硬上限是 100（实测传 6000 仍只回 100 条），只能分页拉全量。
 // 并发从 6 提到 10，约 59 页的串行波次由 10 降到 6，实测耗时约减半。
@@ -253,56 +254,35 @@ async function fetchAllAshareChange() {
   return vals;
 }
 
-// 涨停/跌停家数：东财涨停池 / 跌停池（date 必须是交易日，节假日向前回退）
-async function fetchLimitCount(kind) {
-  const api = kind === 'zt' ? 'getTopicZTPool' : 'getTopicDTPool';
-  const sort = kind === 'zt' ? 'fbt:asc' : 'fund:asc';
-  const d = new Date();
-  for (let i = 0; i < 5; i++) {
-    const ymd = `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
-    const url = `https://push2ex.eastmoney.com/${api}?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=1&sort=${sort}&date=${ymd}`;
-    try {
-      const json = await (await fetch(url)).json();
-      if (json?.data && Number.isFinite(+json.data.tc)) return +json.data.tc;
-    } catch (e) { /* 换前一天再试 */ }
-    d.setDate(d.getDate() - 1);
-  }
-  return null;
-}
-
-// 返回 { up, down, flat, limitUp, limitDown, total, buckets:[{label,value,dir,lv}] }
+// 返回 { up, down, flat, total, buckets:[{label,value,dir,lv}] }
 export async function fetchMarketBreadth() {
-  const [vals, zt, dt] = await Promise.all([
-    fetchAllAshareChange(),
-    fetchLimitCount('zt').catch(() => null),
-    fetchLimitCount('dt').catch(() => null),
-  ]);
+  const vals = await fetchAllAshareChange();
   let up = 0, down = 0, flat = 0;
-  let ge5 = 0, u1to5 = 0, u0to1 = 0, m1to0 = 0, m5tom1 = 0, le5 = 0;
+  let ge10 = 0, u5to10 = 0, u1to5 = 0, u0to1 = 0;
+  let m1to0 = 0, m5tom1 = 0, m10tom5 = 0, le10 = 0;
   for (const v of vals) {
     if (v > 0) up++; else if (v < 0) down++; else flat++;
-    if (v >= 5) ge5++;          // ≥5%（含涨停）
-    else if (v > 1) u1to5++;    // 1%~5%
-    else if (v > 0) u0to1++;    // 0%~1%
-    else if (v < -5) le5++;     // ≤-5%（含跌停）
-    else if (v < -1) m5tom1++;  // -5%~-1%
-    else if (v < 0) m1to0++;    // -1%~0%
+    if (v >= 10) ge10++;         // ≥10%（含 10cm / 20cm 涨停）
+    else if (v >= 5) u5to10++;   // 5%~10%
+    else if (v > 1) u1to5++;     // 1%~5%
+    else if (v > 0) u0to1++;     // 0%~1%
+    else if (v <= -10) le10++;   // ≤-10%（含 10cm / 20cm 跌停）
+    else if (v <= -5) m10tom5++; // -10%~-5%
+    else if (v < -1) m5tom1++;   // -5%~-1%
+    else if (v < 0) m1to0++;     // -1%~0%
   }
-  // 涨跌停池拿不到时按 0 处理（对应档位会并入相邻档，不至于出现负数）
-  const limitUp = Math.max(0, Math.min(zt == null ? 0 : zt, ge5));
-  const limitDown = Math.max(0, Math.min(dt == null ? 0 : dt, le5));
   const buckets = [
-    { label: '涨停', value: limitUp, dir: 1, lv: 4 },
-    { label: '>5%', value: Math.max(0, ge5 - limitUp), dir: 1, lv: 3 },
+    { label: '≥10%', value: ge10, dir: 1, lv: 4 },
+    { label: '5-10%', value: u5to10, dir: 1, lv: 3 },
     { label: '1-5%', value: u1to5, dir: 1, lv: 2 },
     { label: '0-1%', value: u0to1, dir: 1, lv: 1 },
     { label: '平盘', value: flat, dir: 0, lv: 0 },
     { label: '0-1%', value: m1to0, dir: -1, lv: 1 },
-    { label: '1-5%', value: m5tom1, dir: -1, lv: 2 },
-    { label: '<-5%', value: Math.max(0, le5 - limitDown), dir: -1, lv: 3 },
-    { label: '跌停', value: limitDown, dir: -1, lv: 4 },
+    { label: '-1~-5%', value: m5tom1, dir: -1, lv: 2 },
+    { label: '-5~-10%', value: m10tom5, dir: -1, lv: 3 },
+    { label: '≤-10%', value: le10, dir: -1, lv: 4 },
   ];
-  return { up, down, flat, limitUp, limitDown, total: vals.length, buckets };
+  return { up, down, flat, total: vals.length, buckets };
 }
 
 // ---- 三市成交额（上证 + 深证 + 北证50 的分时成交额即沪深京总成交额）----

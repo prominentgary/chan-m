@@ -942,7 +942,9 @@ body.mono .hg-bd-col[data-lv="2"] .hg-bd-bar { opacity: .85; }
 body.mono .hg-bd-col[data-lv="3"] .hg-bd-bar { opacity: .7; }
 body.mono .hg-bd-col[data-lv="4"] .hg-bd-bar { opacity: .55; }
 .hg-bd-lab {
-  font-size: 9px;
+  /* 9 根柱在 320px 窄屏每列只有约 29px，'-5~-10%' 这类标签需要 8px 才不互相压字 */
+  font-size: 8px;
+  letter-spacing: -.2px;
   line-height: 1;
   color: var(--wx-muted);
   white-space: nowrap;
