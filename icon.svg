@@ -1,7 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
   <rect width="192" height="192" rx="40" fill="#0f172a"/>
-  <g fill="none" stroke="#38bdf8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="none" stroke="#f0b429" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
     <path d="M40 137 L71 71 L101 112 L142 46"/>
     <path d="M121 46 L142 46 L142 79"/>
   </g>
+  <!-- 右下角 M 徽标：区分桌面端（Chan）与移动端（Chan-M） -->
+  <circle cx="150" cy="150" r="31" fill="#f0b429" stroke="#0f172a" stroke-width="6"/>
+  <text x="150" y="150" text-anchor="middle" dominant-baseline="central" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="38" font-weight="700" fill="#0f172a">M</text>
 </svg>
