@@ -1,7 +1,7 @@
 {
   "code": "sh000688",
   "period": "week",
-  "exportedAt": 1797525112857,
+  "exportedAt": 1797782262584,
   "segments": [
     {
       "id": "s_63x2l7aq",
@@ -211,7 +211,112 @@
     },
     {
       "id": "preset_hk04i5jn",
-      "name": "",
+      "name": "1分钟同级别分解",
+      "segments": [
+        {
+          "id": "s_xoovdu0o",
+          "kind": "segment",
+          "period": "week",
+          "direction": "up",
+          "start": {
+            "time": 1706803200,
+            "price": 635.739990234375
+          },
+          "end": {
+            "time": 1714406400,
+            "price": 785.0700073242188
+          }
+        },
+        {
+          "id": "s_4oeiy46l",
+          "kind": "segment",
+          "period": "week",
+          "direction": "down",
+          "start": {
+            "time": 1714406400,
+            "price": 785.0700073242188
+          },
+          "end": {
+            "time": 1726761600,
+            "price": 640.3499755859375
+          }
+        },
+        {
+          "id": "s_cr8sk19c",
+          "kind": "segment",
+          "period": "week",
+          "direction": "up",
+          "start": {
+            "time": 1726761600,
+            "price": 640.3499755859375
+          },
+          "end": {
+            "time": 1735228800,
+            "price": 1044.1500244140625
+          }
+        },
+        {
+          "id": "s_7i0o1e2h",
+          "kind": "segment",
+          "period": "week",
+          "direction": "down",
+          "start": {
+            "time": 1735228800,
+            "price": 1044.1500244140625
+          },
+          "end": {
+            "time": 1743609600,
+            "price": 877.7100219726562
+          }
+        },
+        {
+          "id": "s_cskja2qw",
+          "kind": "segment",
+          "period": "week",
+          "direction": "up",
+          "start": {
+            "time": 1743609600,
+            "price": 877.7100219726562
+          },
+          "end": {
+            "time": 1759161600,
+            "price": 1588.8299560546875
+          }
+        },
+        {
+          "id": "s_hv7a9098",
+          "kind": "segment",
+          "period": "week",
+          "direction": "down",
+          "start": {
+            "time": 1759161600,
+            "price": 1588.8299560546875
+          },
+          "end": {
+            "time": 1773936000,
+            "price": 1249.010009765625
+          }
+        },
+        {
+          "id": "s_t4e76gbb",
+          "kind": "segment",
+          "period": "week",
+          "direction": "up",
+          "start": {
+            "time": 1773936000,
+            "price": 1249.010009765625
+          },
+          "end": {
+            "time": 1782403200,
+            "price": 2255.25
+          }
+        }
+      ],
+      "zhongshus": []
+    },
+    {
+      "id": "preset_gy4eorr1",
+      "name": "5分钟同级别分解",
       "segments": [
         {
           "id": "s_xoovdu0o",
@@ -3168,12 +3273,12 @@
       "volume": 588687.0
     },
     {
-      "time": "2026-12-17",
+      "time": "2026-12-18",
       "open": 1354.9200439453125,
       "high": 1373.22998046875,
       "low": 1316.9000244140625,
-      "close": 1340.1199951171875,
-      "volume": 461171.0
+      "close": 1343.9000244140625,
+      "volume": 572378.0
     }
   ]
 }

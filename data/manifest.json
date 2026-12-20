@@ -12,14 +12,14 @@
         "day",
         "week"
       ],
-      "a0Period": "1m",
+      "a0Period": "30m",
       "presets": [
         {
           "id": "default",
           "name": ""
         },
         {
-          "id": "preset_nt8uyzl7",
+          "id": "preset_e7qfo47k",
           "name": ""
         }
       ]
@@ -44,7 +44,11 @@
         },
         {
           "id": "preset_hk04i5jn",
-          "name": ""
+          "name": "1分钟同级别分解"
+        },
+        {
+          "id": "preset_gy4eorr1",
+          "name": "5分钟同级别分解"
         }
       ]
     },
@@ -89,10 +93,6 @@
         {
           "id": "default",
           "name": ""
-        },
-        {
-          "id": "preset_chf5cp9r",
-          "name": "中枢视角"
         },
         {
           "id": "preset_64ou40pm",
