@@ -1,10 +1,24 @@
 {
   "code": "sh000688",
   "period": "15m",
-  "exportedAt": 1797782262505,
+  "exportedAt": 1797954453934,
   "segments": [
     {
-      "id": "s_1waghkvg",
+      "id": "s_0uab2nyc",
+      "kind": "segment",
+      "period": "5m",
+      "direction": "down",
+      "start": {
+        "time": 1793933400,
+        "price": 1288.3800048828125
+      },
+      "end": {
+        "time": 1793948100,
+        "price": 1245.510009765625
+      }
+    },
+    {
+      "id": "s_mewbzi70",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
@@ -18,7 +32,7 @@
       }
     },
     {
-      "id": "s_6c2g1ysk",
+      "id": "s_lhtceais",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
@@ -32,7 +46,7 @@
       }
     },
     {
-      "id": "s_zpx5x3ry",
+      "id": "s_5phdxh23",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
@@ -41,40 +55,12 @@
         "price": 1151.1800537109375
       },
       "end": {
-        "time": 1793772600,
-        "price": 1264.0699462890625
-      }
-    },
-    {
-      "id": "s_u5du7qb9",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "down",
-      "start": {
-        "time": 1793772600,
-        "price": 1264.0699462890625
-      },
-      "end": {
-        "time": 1793842500,
-        "price": 1236.010009765625
-      }
-    },
-    {
-      "id": "s_1b1jpvyc",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "up",
-      "start": {
-        "time": 1793842500,
-        "price": 1236.010009765625
-      },
-      "end": {
         "time": 1793845500,
         "price": 1329.1400146484375
       }
     },
     {
-      "id": "s_s8ist8i9",
+      "id": "s_stag5cif",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
@@ -88,7 +74,7 @@
       }
     },
     {
-      "id": "s_c5numk2t",
+      "id": "s_yy3gb509",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
@@ -102,21 +88,7 @@
       }
     },
     {
-      "id": "s_eud7e1vp",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "down",
-      "start": {
-        "time": 1793933400,
-        "price": 1288.3800048828125
-      },
-      "end": {
-        "time": 1793948100,
-        "price": 1245.510009765625
-      }
-    },
-    {
-      "id": "s_6xvp2jp3",
+      "id": "s_nccy828k",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
@@ -130,7 +102,7 @@
       }
     },
     {
-      "id": "s_clkte4rf",
+      "id": "s_h5h2dhr2",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
@@ -144,7 +116,7 @@
       }
     },
     {
-      "id": "s_2bjausd9",
+      "id": "s_zp0i1drg",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
@@ -158,7 +130,7 @@
       }
     },
     {
-      "id": "s_5fhcp4ae",
+      "id": "s_l2rsr7mq",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
@@ -167,40 +139,12 @@
         "price": 1291.0899658203125
       },
       "end": {
-        "time": 1794287100,
-        "price": 1268.8499755859375
-      }
-    },
-    {
-      "id": "s_dyvcmtmo",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "up",
-      "start": {
-        "time": 1794287100,
-        "price": 1268.8499755859375
-      },
-      "end": {
-        "time": 1794361800,
-        "price": 1275.800048828125
-      }
-    },
-    {
-      "id": "s_o6pagscu",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "down",
-      "start": {
-        "time": 1794361800,
-        "price": 1275.800048828125
-      },
-      "end": {
         "time": 1794366000,
         "price": 1254.25
       }
     },
     {
-      "id": "s_32h2z0ve",
+      "id": "s_bwp7dajb",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
@@ -214,7 +158,7 @@
       }
     },
     {
-      "id": "s_1v1zs8l3",
+      "id": "s_mrzaugnv",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
@@ -223,68 +167,12 @@
         "price": 1364.8800048828125
       },
       "end": {
-        "time": 1794462900,
-        "price": 1306.97998046875
-      }
-    },
-    {
-      "id": "s_7uu9ltm1",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "up",
-      "start": {
-        "time": 1794462900,
-        "price": 1306.97998046875
-      },
-      "end": {
-        "time": 1794535500,
-        "price": 1342.1300048828125
-      }
-    },
-    {
-      "id": "s_mjky12tx",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "down",
-      "start": {
-        "time": 1794535500,
-        "price": 1342.1300048828125
-      },
-      "end": {
-        "time": 1794794700,
-        "price": 1223.8499755859375
-      }
-    },
-    {
-      "id": "s_k4qlfbui",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "up",
-      "start": {
-        "time": 1794794700,
-        "price": 1223.8499755859375
-      },
-      "end": {
-        "time": 1794799800,
-        "price": 1247.77001953125
-      }
-    },
-    {
-      "id": "s_t9aq8own",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "down",
-      "start": {
-        "time": 1794799800,
-        "price": 1247.77001953125
-      },
-      "end": {
         "time": 1794811500,
         "price": 1200.550048828125
       }
     },
     {
-      "id": "s_n7ti0k4d",
+      "id": "s_n3009lr5",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
@@ -298,7 +186,7 @@
       }
     },
     {
-      "id": "s_la57hrji",
+      "id": "s_9gtvgp2a",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
@@ -312,7 +200,7 @@
       }
     },
     {
-      "id": "s_1wu2is95",
+      "id": "s_muw8kr8e",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
@@ -321,46 +209,18 @@
         "price": 1206.010009765625
       },
       "end": {
-        "time": 1794967800,
-        "price": 1249.969970703125
+        "time": 1794980100,
+        "price": 1263.5
       }
     },
     {
-      "id": "s_otthkvbq",
+      "id": "s_37i74x0p",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
       "start": {
-        "time": 1794967800,
-        "price": 1249.969970703125
-      },
-      "end": {
-        "time": 1794978600,
-        "price": 1220.300048828125
-      }
-    },
-    {
-      "id": "s_aougzlb4",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "up",
-      "start": {
-        "time": 1794978600,
-        "price": 1220.300048828125
-      },
-      "end": {
-        "time": 1794981300,
-        "price": 1259.93994140625
-      }
-    },
-    {
-      "id": "s_m47tuyut",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "down",
-      "start": {
-        "time": 1794981300,
-        "price": 1259.93994140625
+        "time": 1794980100,
+        "price": 1263.5
       },
       "end": {
         "time": 1795053000,
@@ -368,7 +228,7 @@
       }
     },
     {
-      "id": "s_u9q0ni1f",
+      "id": "s_dwagga37",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
@@ -377,40 +237,12 @@
         "price": 1220.3800048828125
       },
       "end": {
-        "time": 1795065300,
-        "price": 1274.8499755859375
-      }
-    },
-    {
-      "id": "s_4jrqajox",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "down",
-      "start": {
-        "time": 1795065300,
-        "price": 1274.8499755859375
-      },
-      "end": {
-        "time": 1795068900,
-        "price": 1251.010009765625
-      }
-    },
-    {
-      "id": "s_u3r9m0l1",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "up",
-      "start": {
-        "time": 1795068900,
-        "price": 1251.010009765625
-      },
-      "end": {
         "time": 1795071000,
         "price": 1276.780029296875
       }
     },
     {
-      "id": "s_vnhl1jw6",
+      "id": "s_dek4j6mc",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
@@ -419,18 +251,18 @@
         "price": 1276.780029296875
       },
       "end": {
-        "time": 1795144500,
-        "price": 1223.7900390625
+        "time": 1795152300,
+        "price": 1222.0899658203125
       }
     },
     {
-      "id": "s_p140iw4r",
+      "id": "s_x2cxcjb3",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
       "start": {
-        "time": 1795144500,
-        "price": 1223.7900390625
+        "time": 1795152300,
+        "price": 1222.0899658203125
       },
       "end": {
         "time": 1795156500,
@@ -438,7 +270,7 @@
       }
     },
     {
-      "id": "s_52u4vxor",
+      "id": "s_n83fsk8r",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
@@ -452,7 +284,7 @@
       }
     },
     {
-      "id": "s_1x3vmbl8",
+      "id": "s_j0sbt1ws",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
@@ -461,102 +293,18 @@
         "price": 1177.8499755859375
       },
       "end": {
-        "time": 1795413000,
-        "price": 1243.1600341796875
+        "time": 1795484400,
+        "price": 1279.43994140625
       }
     },
     {
-      "id": "s_j2w9wugx",
+      "id": "s_7nain1cb",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
       "start": {
-        "time": 1795413000,
-        "price": 1243.1600341796875
-      },
-      "end": {
-        "time": 1795416900,
-        "price": 1222.3199462890625
-      }
-    },
-    {
-      "id": "s_dpv0sf12",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "up",
-      "start": {
-        "time": 1795416900,
-        "price": 1222.3199462890625
-      },
-      "end": {
-        "time": 1795486500,
-        "price": 1278.489990234375
-      }
-    },
-    {
-      "id": "s_v88twtpz",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "down",
-      "start": {
-        "time": 1795486500,
-        "price": 1278.489990234375
-      },
-      "end": {
-        "time": 1795496700,
-        "price": 1257.43994140625
-      }
-    },
-    {
-      "id": "s_e762d0s8",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "up",
-      "start": {
-        "time": 1795496700,
-        "price": 1257.43994140625
-      },
-      "end": {
-        "time": 1795499400,
-        "price": 1271.43994140625
-      }
-    },
-    {
-      "id": "s_1vvpaht3",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "down",
-      "start": {
-        "time": 1795499400,
-        "price": 1271.43994140625
-      },
-      "end": {
-        "time": 1795570500,
-        "price": 1202
-      }
-    },
-    {
-      "id": "s_voajr2kn",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "up",
-      "start": {
-        "time": 1795570500,
-        "price": 1202
-      },
-      "end": {
-        "time": 1795577400,
-        "price": 1226.8299560546875
-      }
-    },
-    {
-      "id": "s_gk6i3i3e",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "down",
-      "start": {
-        "time": 1795577400,
-        "price": 1226.8299560546875
+        "time": 1795484400,
+        "price": 1279.43994140625
       },
       "end": {
         "time": 1795657500,
@@ -564,7 +312,7 @@
       }
     },
     {
-      "id": "s_3kv0rt15",
+      "id": "s_tfvmhz2p",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
@@ -578,7 +326,7 @@
       }
     },
     {
-      "id": "s_zu867rh2",
+      "id": "s_f5lvbkew",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
@@ -592,7 +340,7 @@
       }
     },
     {
-      "id": "s_79c8v6aa",
+      "id": "s_fudp8rff",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
@@ -601,116 +349,88 @@
         "price": 1156.5699462890625
       },
       "end": {
-        "time": 1796002800,
-        "price": 1367.6400146484375
+        "time": 1796015100,
+        "price": 1429.47998046875
       }
     },
     {
-      "id": "s_50wx533j",
+      "id": "s_iz40c21g",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
       "start": {
-        "time": 1796002800,
-        "price": 1367.6400146484375
+        "time": 1796015100,
+        "price": 1429.47998046875
       },
       "end": {
-        "time": 1796006400,
-        "price": 1348.1199951171875
+        "time": 1796090400,
+        "price": 1376.72998046875
       }
     },
     {
-      "id": "s_btjyp87e",
+      "id": "s_iggksuur",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
       "start": {
-        "time": 1796006400,
-        "price": 1348.1199951171875
+        "time": 1796090400,
+        "price": 1376.72998046875
       },
       "end": {
-        "time": 1796021100,
-        "price": 1426.77001953125
+        "time": 1796093700,
+        "price": 1399.3699951171875
       }
     },
     {
-      "id": "s_70j3g8gq",
+      "id": "s_qpp66drz",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
       "start": {
-        "time": 1796021100,
-        "price": 1426.77001953125
+        "time": 1796093700,
+        "price": 1399.3699951171875
       },
       "end": {
-        "time": 1796102700,
-        "price": 1361.43994140625
+        "time": 1796107800,
+        "price": 1361.18994140625
       }
     },
     {
-      "id": "s_597836mc",
+      "id": "s_b3m9lgjp",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
       "start": {
-        "time": 1796102700,
-        "price": 1361.43994140625
+        "time": 1796107800,
+        "price": 1361.18994140625
       },
       "end": {
-        "time": 1796176200,
-        "price": 1404.0699462890625
+        "time": 1796188800,
+        "price": 1412.1400146484375
       }
     },
     {
-      "id": "s_52qx58t2",
+      "id": "s_tdky7in6",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
       "start": {
-        "time": 1796176200,
-        "price": 1404.0699462890625
+        "time": 1796188800,
+        "price": 1412.1400146484375
       },
       "end": {
-        "time": 1796181600,
-        "price": 1366.0699462890625
+        "time": 1796262000,
+        "price": 1373.0999755859375
       }
     },
     {
-      "id": "s_sptxn35q",
+      "id": "s_ygt2q49m",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
       "start": {
-        "time": 1796181600,
-        "price": 1366.0699462890625
-      },
-      "end": {
-        "time": 1796193300,
-        "price": 1411.6199951171875
-      }
-    },
-    {
-      "id": "s_5rtzg4zd",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "down",
-      "start": {
-        "time": 1796193300,
-        "price": 1411.6199951171875
-      },
-      "end": {
-        "time": 1796265300,
-        "price": 1379.469970703125
-      }
-    },
-    {
-      "id": "s_dy2wreyv",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "up",
-      "start": {
-        "time": 1796265300,
-        "price": 1379.469970703125
+        "time": 1796262000,
+        "price": 1373.0999755859375
       },
       "end": {
         "time": 1796274300,
@@ -718,7 +438,7 @@
       }
     },
     {
-      "id": "s_wqfw7lng",
+      "id": "s_imx9ann0",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
@@ -732,7 +452,7 @@
       }
     },
     {
-      "id": "s_g0gfqwpe",
+      "id": "s_bzpygb7c",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
@@ -746,7 +466,7 @@
       }
     },
     {
-      "id": "s_mvnq70q1",
+      "id": "s_p0d9sx5j",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
@@ -755,40 +475,12 @@
         "price": 1416.280029296875
       },
       "end": {
-        "time": 1796362500,
-        "price": 1357.6500244140625
-      }
-    },
-    {
-      "id": "s_wmmtgb60",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "up",
-      "start": {
-        "time": 1796362500,
-        "price": 1357.6500244140625
-      },
-      "end": {
-        "time": 1796365200,
-        "price": 1380.0699462890625
-      }
-    },
-    {
-      "id": "s_rhkpi0ma",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "down",
-      "start": {
-        "time": 1796365200,
-        "price": 1380.0699462890625
-      },
-      "end": {
         "time": 1796607900,
         "price": 1347.47998046875
       }
     },
     {
-      "id": "s_en48p37p",
+      "id": "s_ugy0sxim",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
@@ -802,7 +494,7 @@
       }
     },
     {
-      "id": "s_chqbu35w",
+      "id": "s_wrhxgkjs",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
@@ -816,7 +508,7 @@
       }
     },
     {
-      "id": "s_dehdzfgo",
+      "id": "s_wg9fb3h7",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
@@ -830,7 +522,7 @@
       }
     },
     {
-      "id": "s_qjep1hil",
+      "id": "s_bda8d8wy",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
@@ -839,60 +531,32 @@
         "price": 1385.77001953125
       },
       "end": {
-        "time": 1796710500,
-        "price": 1354.9200439453125
+        "time": 1796780100,
+        "price": 1348.260009765625
       }
     },
     {
-      "id": "s_vzhr5w0r",
+      "id": "s_yfjf0nc0",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
       "start": {
-        "time": 1796710500,
-        "price": 1354.9200439453125
+        "time": 1796780100,
+        "price": 1348.260009765625
       },
       "end": {
-        "time": 1796781600,
-        "price": 1385.4599609375
+        "time": 1796794800,
+        "price": 1390.300048828125
       }
     },
     {
-      "id": "s_sohvh226",
+      "id": "s_6zrlsfue",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
       "start": {
-        "time": 1796781600,
-        "price": 1385.4599609375
-      },
-      "end": {
-        "time": 1796792700,
-        "price": 1364.219970703125
-      }
-    },
-    {
-      "id": "s_illrof6j",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "up",
-      "start": {
-        "time": 1796792700,
-        "price": 1364.219970703125
-      },
-      "end": {
-        "time": 1796796600,
-        "price": 1390.4599609375
-      }
-    },
-    {
-      "id": "s_8f9qsltg",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "down",
-      "start": {
-        "time": 1796796600,
-        "price": 1390.4599609375
+        "time": 1796794800,
+        "price": 1390.300048828125
       },
       "end": {
         "time": 1796867700,
@@ -900,7 +564,7 @@
       }
     },
     {
-      "id": "s_jzpyegrx",
+      "id": "s_qhrehpgr",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
@@ -914,7 +578,7 @@
       }
     },
     {
-      "id": "s_a0dwekge",
+      "id": "s_gt264gfl",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
@@ -928,7 +592,7 @@
       }
     },
     {
-      "id": "s_5x9bgtx9",
+      "id": "s_nz3guoi2",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
@@ -937,46 +601,18 @@
         "price": 1327.8199462890625
       },
       "end": {
-        "time": 1796967000,
-        "price": 1352.780029296875
+        "time": 1796971800,
+        "price": 1352.8199462890625
       }
     },
     {
-      "id": "s_gtk2csyw",
+      "id": "s_9fsguhzl",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
       "start": {
-        "time": 1796967000,
-        "price": 1352.780029296875
-      },
-      "end": {
-        "time": 1796970300,
-        "price": 1340.02001953125
-      }
-    },
-    {
-      "id": "s_jtidqkhd",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "up",
-      "start": {
-        "time": 1796970300,
-        "price": 1340.02001953125
-      },
-      "end": {
-        "time": 1797213300,
-        "price": 1347
-      }
-    },
-    {
-      "id": "s_37igm5be",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "down",
-      "start": {
-        "time": 1797213300,
-        "price": 1347
+        "time": 1796971800,
+        "price": 1352.8199462890625
       },
       "end": {
         "time": 1797227100,
@@ -984,7 +620,7 @@
       }
     },
     {
-      "id": "s_cjlw5moa",
+      "id": "s_u10bdsh8",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
@@ -993,74 +629,18 @@
         "price": 1317.93994140625
       },
       "end": {
-        "time": 1797230400,
-        "price": 1336.3399658203125
-      }
-    },
-    {
-      "id": "s_3tudyac1",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "down",
-      "start": {
-        "time": 1797230400,
-        "price": 1336.3399658203125
-      },
-      "end": {
-        "time": 1797300300,
-        "price": 1318.300048828125
-      }
-    },
-    {
-      "id": "s_ztfzgiwr",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "up",
-      "start": {
-        "time": 1797300300,
-        "price": 1318.300048828125
-      },
-      "end": {
         "time": 1797303600,
         "price": 1355.27001953125
       }
     },
     {
-      "id": "s_4prig1c0",
+      "id": "s_ggtivxuw",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
       "start": {
         "time": 1797303600,
         "price": 1355.27001953125
-      },
-      "end": {
-        "time": 1797313200,
-        "price": 1336.6600341796875
-      }
-    },
-    {
-      "id": "s_165gd8hg",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "up",
-      "start": {
-        "time": 1797313200,
-        "price": 1336.6600341796875
-      },
-      "end": {
-        "time": 1797316200,
-        "price": 1353.1500244140625
-      }
-    },
-    {
-      "id": "s_jkwqvxlj",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "down",
-      "start": {
-        "time": 1797316200,
-        "price": 1353.1500244140625
       },
       "end": {
         "time": 1797385800,
@@ -1068,7 +648,7 @@
       }
     },
     {
-      "id": "s_u0y39w7z",
+      "id": "s_uc4oleil",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
@@ -1082,7 +662,7 @@
       }
     },
     {
-      "id": "s_ay5v3h5q",
+      "id": "s_uzirjmpf",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
@@ -1091,40 +671,12 @@
         "price": 1373.22998046875
       },
       "end": {
-        "time": 1797404400,
-        "price": 1342.6300048828125
-      }
-    },
-    {
-      "id": "s_d4zs95pf",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "up",
-      "start": {
-        "time": 1797404400,
-        "price": 1342.6300048828125
-      },
-      "end": {
-        "time": 1797474300,
-        "price": 1357.050048828125
-      }
-    },
-    {
-      "id": "s_btbh5hv3",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "down",
-      "start": {
-        "time": 1797474300,
-        "price": 1357.050048828125
-      },
-      "end": {
         "time": 1797484500,
         "price": 1334.1800537109375
       }
     },
     {
-      "id": "s_9h54psye",
+      "id": "s_1r1l2o0p",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
@@ -1138,7 +690,7 @@
       }
     },
     {
-      "id": "s_nhruqr7g",
+      "id": "s_lmpejchw",
       "kind": "segment",
       "period": "5m",
       "direction": "down",
@@ -1147,141 +699,140 @@
         "price": 1365.1300048828125
       },
       "end": {
-        "time": 1797561900,
-        "price": 1347.52001953125
+        "time": 1797816900,
+        "price": 1333.969970703125
       }
     },
     {
-      "id": "s_qrhvwud7",
+      "id": "s_bmoi0o6t",
       "kind": "segment",
       "period": "5m",
       "direction": "up",
       "start": {
-        "time": 1797561900,
-        "price": 1347.52001953125
+        "time": 1797816900,
+        "price": 1333.969970703125
       },
       "end": {
-        "time": 1797564300,
-        "price": 1352.780029296875
-      }
-    },
-    {
-      "id": "s_0r2xw4j5",
-      "kind": "segment",
-      "period": "5m",
-      "direction": "down",
-      "start": {
-        "time": 1797564300,
-        "price": 1352.780029296875
-      },
-      "end": {
-        "time": 1797575700,
-        "price": 1336.5400390625
+        "time": 1797823800,
+        "price": 1348.72998046875
       }
     }
   ],
   "zhongshus": [
     {
-      "id": "s_91flbfj3",
-      "kind": "zhongshu",
-      "segmentIds": [],
-      "startTime": 1791515700,
-      "endTime": 1791869700,
-      "low": 1431.0699462890625,
-      "high": 1466.8800048828125,
-      "points": [
-        {
-          "time": 1791515700,
-          "price": 1466.8800048828125
-        },
-        {
-          "time": 1791869700,
-          "price": 1431.0699462890625
-        }
-      ]
-    },
-    {
-      "id": "s_fpmb7y3s",
+      "id": "s_4qoh2hpm",
       "kind": "zhongshu",
       "segmentIds": [
-        "s_voajr2kn",
-        "s_gk6i3i3e",
-        "s_3kv0rt15"
+        "s_stag5cif",
+        "s_yy3gb509",
+        "s_0uab2nyc",
+        "s_nccy828k",
+        "s_h5h2dhr2",
+        "s_zp0i1drg",
+        "s_l2rsr7mq"
       ],
-      "startTime": 1795570500,
-      "endTime": 1795659900,
-      "low": 1202,
-      "high": 1202.31005859375,
+      "startTime": 1793845500,
+      "endTime": 1794366000,
+      "low": 1245.510009765625,
+      "high": 1288.3800048828125,
       "points": [
         {
-          "time": 1795570500,
-          "price": 1202.31005859375
+          "time": 1793845500,
+          "price": 1288.3800048828125
         },
         {
-          "time": 1795659900,
-          "price": 1202
+          "time": 1794366000,
+          "price": 1245.510009765625
         }
       ],
       "baseSegmentIds": [
-        "s_voajr2kn",
-        "s_gk6i3i3e",
-        "s_3kv0rt15"
+        "s_stag5cif",
+        "s_yy3gb509",
+        "s_0uab2nyc"
       ]
     },
     {
-      "id": "s_yw5qtmaq",
+      "id": "s_ysh25he7",
       "kind": "zhongshu",
       "segmentIds": [
-        "s_wmmtgb60",
-        "s_rhkpi0ma",
-        "s_en48p37p"
-      ],
-      "startTime": 1796362500,
-      "endTime": 1796612700,
-      "low": 1357.6500244140625,
-      "high": 1376.6400146484375,
-      "points": [
-        {
-          "time": 1796362500,
-          "price": 1376.6400146484375
-        },
-        {
-          "time": 1796612700,
-          "price": 1357.6500244140625
-        }
-      ],
-      "baseSegmentIds": [
-        "s_wmmtgb60",
-        "s_rhkpi0ma",
-        "s_en48p37p"
-      ]
-    },
-    {
-      "id": "s_6wq4pklz",
-      "kind": "zhongshu",
-      "segmentIds": [
-        "s_qjep1hil",
-        "s_vzhr5w0r",
-        "s_sohvh226"
+        "s_bda8d8wy",
+        "s_yfjf0nc0",
+        "s_6zrlsfue"
       ],
       "startTime": 1796706300,
-      "endTime": 1796792700,
-      "low": 1358.27001953125,
-      "high": 1385.4599609375,
+      "endTime": 1796867700,
+      "low": 1376.5899658203125,
+      "high": 1385.77001953125,
       "points": [
         {
           "time": 1796706300,
-          "price": 1385.4599609375
+          "price": 1385.77001953125
         },
         {
-          "time": 1796792700,
-          "price": 1358.27001953125
+          "time": 1796867700,
+          "price": 1376.5899658203125
         }
       ],
       "baseSegmentIds": [
-        "s_qjep1hil",
-        "s_vzhr5w0r",
-        "s_sohvh226"
+        "s_bda8d8wy",
+        "s_yfjf0nc0",
+        "s_6zrlsfue"
+      ]
+    },
+    {
+      "id": "s_3gzeq0uh",
+      "kind": "zhongshu",
+      "segmentIds": [
+        "s_ggtivxuw",
+        "s_uc4oleil",
+        "s_uzirjmpf"
+      ],
+      "startTime": 1797303600,
+      "endTime": 1797484500,
+      "low": 1334.1800537109375,
+      "high": 1355.27001953125,
+      "points": [
+        {
+          "time": 1797303600,
+          "price": 1355.27001953125
+        },
+        {
+          "time": 1797484500,
+          "price": 1334.1800537109375
+        }
+      ],
+      "baseSegmentIds": [
+        "s_ggtivxuw",
+        "s_uc4oleil",
+        "s_uzirjmpf"
+      ]
+    },
+    {
+      "id": "s_e448cgqc",
+      "kind": "zhongshu",
+      "segmentIds": [
+        "s_iz40c21g",
+        "s_iggksuur",
+        "s_qpp66drz"
+      ],
+      "startTime": 1796015100,
+      "endTime": 1796107800,
+      "low": 1376.72998046875,
+      "high": 1399.3699951171875,
+      "points": [
+        {
+          "time": 1796015100,
+          "price": 1399.3699951171875
+        },
+        {
+          "time": 1796107800,
+          "price": 1376.72998046875
+        }
+      ],
+      "baseSegmentIds": [
+        "s_iz40c21g",
+        "s_iggksuur",
+        "s_qpp66drz"
       ]
     }
   ],
@@ -1291,7 +842,21 @@
       "name": "",
       "segments": [
         {
-          "id": "s_1waghkvg",
+          "id": "s_0uab2nyc",
+          "kind": "segment",
+          "period": "5m",
+          "direction": "down",
+          "start": {
+            "time": 1793933400,
+            "price": 1288.3800048828125
+          },
+          "end": {
+            "time": 1793948100,
+            "price": 1245.510009765625
+          }
+        },
+        {
+          "id": "s_mewbzi70",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
@@ -1305,7 +870,7 @@
           }
         },
         {
-          "id": "s_6c2g1ysk",
+          "id": "s_lhtceais",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
@@ -1319,7 +884,7 @@
           }
         },
         {
-          "id": "s_zpx5x3ry",
+          "id": "s_5phdxh23",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
@@ -1328,40 +893,12 @@
             "price": 1151.1800537109375
           },
           "end": {
-            "time": 1793772600,
-            "price": 1264.0699462890625
-          }
-        },
-        {
-          "id": "s_u5du7qb9",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1793772600,
-            "price": 1264.0699462890625
-          },
-          "end": {
-            "time": 1793842500,
-            "price": 1236.010009765625
-          }
-        },
-        {
-          "id": "s_1b1jpvyc",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1793842500,
-            "price": 1236.010009765625
-          },
-          "end": {
             "time": 1793845500,
             "price": 1329.1400146484375
           }
         },
         {
-          "id": "s_s8ist8i9",
+          "id": "s_stag5cif",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
@@ -1375,7 +912,7 @@
           }
         },
         {
-          "id": "s_c5numk2t",
+          "id": "s_yy3gb509",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
@@ -1389,21 +926,7 @@
           }
         },
         {
-          "id": "s_eud7e1vp",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1793933400,
-            "price": 1288.3800048828125
-          },
-          "end": {
-            "time": 1793948100,
-            "price": 1245.510009765625
-          }
-        },
-        {
-          "id": "s_6xvp2jp3",
+          "id": "s_nccy828k",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
@@ -1417,7 +940,7 @@
           }
         },
         {
-          "id": "s_clkte4rf",
+          "id": "s_h5h2dhr2",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
@@ -1431,7 +954,7 @@
           }
         },
         {
-          "id": "s_2bjausd9",
+          "id": "s_zp0i1drg",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
@@ -1445,7 +968,7 @@
           }
         },
         {
-          "id": "s_5fhcp4ae",
+          "id": "s_l2rsr7mq",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
@@ -1454,40 +977,12 @@
             "price": 1291.0899658203125
           },
           "end": {
-            "time": 1794287100,
-            "price": 1268.8499755859375
-          }
-        },
-        {
-          "id": "s_dyvcmtmo",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1794287100,
-            "price": 1268.8499755859375
-          },
-          "end": {
-            "time": 1794361800,
-            "price": 1275.800048828125
-          }
-        },
-        {
-          "id": "s_o6pagscu",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794361800,
-            "price": 1275.800048828125
-          },
-          "end": {
             "time": 1794366000,
             "price": 1254.25
           }
         },
         {
-          "id": "s_32h2z0ve",
+          "id": "s_bwp7dajb",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
@@ -1501,7 +996,7 @@
           }
         },
         {
-          "id": "s_1v1zs8l3",
+          "id": "s_mrzaugnv",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
@@ -1510,68 +1005,12 @@
             "price": 1364.8800048828125
           },
           "end": {
-            "time": 1794462900,
-            "price": 1306.97998046875
-          }
-        },
-        {
-          "id": "s_7uu9ltm1",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1794462900,
-            "price": 1306.97998046875
-          },
-          "end": {
-            "time": 1794535500,
-            "price": 1342.1300048828125
-          }
-        },
-        {
-          "id": "s_mjky12tx",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794535500,
-            "price": 1342.1300048828125
-          },
-          "end": {
-            "time": 1794794700,
-            "price": 1223.8499755859375
-          }
-        },
-        {
-          "id": "s_k4qlfbui",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1794794700,
-            "price": 1223.8499755859375
-          },
-          "end": {
-            "time": 1794799800,
-            "price": 1247.77001953125
-          }
-        },
-        {
-          "id": "s_t9aq8own",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794799800,
-            "price": 1247.77001953125
-          },
-          "end": {
             "time": 1794811500,
             "price": 1200.550048828125
           }
         },
         {
-          "id": "s_n7ti0k4d",
+          "id": "s_n3009lr5",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
@@ -1585,7 +1024,7 @@
           }
         },
         {
-          "id": "s_la57hrji",
+          "id": "s_9gtvgp2a",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
@@ -1599,7 +1038,7 @@
           }
         },
         {
-          "id": "s_1wu2is95",
+          "id": "s_muw8kr8e",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
@@ -1608,46 +1047,18 @@
             "price": 1206.010009765625
           },
           "end": {
-            "time": 1794967800,
-            "price": 1249.969970703125
+            "time": 1794980100,
+            "price": 1263.5
           }
         },
         {
-          "id": "s_otthkvbq",
+          "id": "s_37i74x0p",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
           "start": {
-            "time": 1794967800,
-            "price": 1249.969970703125
-          },
-          "end": {
-            "time": 1794978600,
-            "price": 1220.300048828125
-          }
-        },
-        {
-          "id": "s_aougzlb4",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1794978600,
-            "price": 1220.300048828125
-          },
-          "end": {
-            "time": 1794981300,
-            "price": 1259.93994140625
-          }
-        },
-        {
-          "id": "s_m47tuyut",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794981300,
-            "price": 1259.93994140625
+            "time": 1794980100,
+            "price": 1263.5
           },
           "end": {
             "time": 1795053000,
@@ -1655,7 +1066,7 @@
           }
         },
         {
-          "id": "s_u9q0ni1f",
+          "id": "s_dwagga37",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
@@ -1664,40 +1075,12 @@
             "price": 1220.3800048828125
           },
           "end": {
-            "time": 1795065300,
-            "price": 1274.8499755859375
-          }
-        },
-        {
-          "id": "s_4jrqajox",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1795065300,
-            "price": 1274.8499755859375
-          },
-          "end": {
-            "time": 1795068900,
-            "price": 1251.010009765625
-          }
-        },
-        {
-          "id": "s_u3r9m0l1",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795068900,
-            "price": 1251.010009765625
-          },
-          "end": {
             "time": 1795071000,
             "price": 1276.780029296875
           }
         },
         {
-          "id": "s_vnhl1jw6",
+          "id": "s_dek4j6mc",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
@@ -1706,18 +1089,18 @@
             "price": 1276.780029296875
           },
           "end": {
-            "time": 1795144500,
-            "price": 1223.7900390625
+            "time": 1795152300,
+            "price": 1222.0899658203125
           }
         },
         {
-          "id": "s_p140iw4r",
+          "id": "s_x2cxcjb3",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
           "start": {
-            "time": 1795144500,
-            "price": 1223.7900390625
+            "time": 1795152300,
+            "price": 1222.0899658203125
           },
           "end": {
             "time": 1795156500,
@@ -1725,7 +1108,7 @@
           }
         },
         {
-          "id": "s_52u4vxor",
+          "id": "s_n83fsk8r",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
@@ -1739,7 +1122,7 @@
           }
         },
         {
-          "id": "s_1x3vmbl8",
+          "id": "s_j0sbt1ws",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
@@ -1748,102 +1131,18 @@
             "price": 1177.8499755859375
           },
           "end": {
-            "time": 1795413000,
-            "price": 1243.1600341796875
+            "time": 1795484400,
+            "price": 1279.43994140625
           }
         },
         {
-          "id": "s_j2w9wugx",
+          "id": "s_7nain1cb",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
           "start": {
-            "time": 1795413000,
-            "price": 1243.1600341796875
-          },
-          "end": {
-            "time": 1795416900,
-            "price": 1222.3199462890625
-          }
-        },
-        {
-          "id": "s_dpv0sf12",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795416900,
-            "price": 1222.3199462890625
-          },
-          "end": {
-            "time": 1795486500,
-            "price": 1278.489990234375
-          }
-        },
-        {
-          "id": "s_v88twtpz",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1795486500,
-            "price": 1278.489990234375
-          },
-          "end": {
-            "time": 1795496700,
-            "price": 1257.43994140625
-          }
-        },
-        {
-          "id": "s_e762d0s8",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795496700,
-            "price": 1257.43994140625
-          },
-          "end": {
-            "time": 1795499400,
-            "price": 1271.43994140625
-          }
-        },
-        {
-          "id": "s_1vvpaht3",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1795499400,
-            "price": 1271.43994140625
-          },
-          "end": {
-            "time": 1795570500,
-            "price": 1202
-          }
-        },
-        {
-          "id": "s_voajr2kn",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795570500,
-            "price": 1202
-          },
-          "end": {
-            "time": 1795577400,
-            "price": 1226.8299560546875
-          }
-        },
-        {
-          "id": "s_gk6i3i3e",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1795577400,
-            "price": 1226.8299560546875
+            "time": 1795484400,
+            "price": 1279.43994140625
           },
           "end": {
             "time": 1795657500,
@@ -1851,7 +1150,7 @@
           }
         },
         {
-          "id": "s_3kv0rt15",
+          "id": "s_tfvmhz2p",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
@@ -1865,7 +1164,7 @@
           }
         },
         {
-          "id": "s_zu867rh2",
+          "id": "s_f5lvbkew",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
@@ -1879,7 +1178,7 @@
           }
         },
         {
-          "id": "s_79c8v6aa",
+          "id": "s_fudp8rff",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
@@ -1888,116 +1187,88 @@
             "price": 1156.5699462890625
           },
           "end": {
-            "time": 1796002800,
-            "price": 1367.6400146484375
+            "time": 1796015100,
+            "price": 1429.47998046875
           }
         },
         {
-          "id": "s_50wx533j",
+          "id": "s_iz40c21g",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
           "start": {
-            "time": 1796002800,
-            "price": 1367.6400146484375
+            "time": 1796015100,
+            "price": 1429.47998046875
           },
           "end": {
-            "time": 1796006400,
-            "price": 1348.1199951171875
+            "time": 1796090400,
+            "price": 1376.72998046875
           }
         },
         {
-          "id": "s_btjyp87e",
+          "id": "s_iggksuur",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
           "start": {
-            "time": 1796006400,
-            "price": 1348.1199951171875
+            "time": 1796090400,
+            "price": 1376.72998046875
           },
           "end": {
-            "time": 1796021100,
-            "price": 1426.77001953125
+            "time": 1796093700,
+            "price": 1399.3699951171875
           }
         },
         {
-          "id": "s_70j3g8gq",
+          "id": "s_qpp66drz",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
           "start": {
-            "time": 1796021100,
-            "price": 1426.77001953125
+            "time": 1796093700,
+            "price": 1399.3699951171875
           },
           "end": {
-            "time": 1796102700,
-            "price": 1361.43994140625
+            "time": 1796107800,
+            "price": 1361.18994140625
           }
         },
         {
-          "id": "s_597836mc",
+          "id": "s_b3m9lgjp",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
           "start": {
-            "time": 1796102700,
-            "price": 1361.43994140625
+            "time": 1796107800,
+            "price": 1361.18994140625
           },
           "end": {
-            "time": 1796176200,
-            "price": 1404.0699462890625
+            "time": 1796188800,
+            "price": 1412.1400146484375
           }
         },
         {
-          "id": "s_52qx58t2",
+          "id": "s_tdky7in6",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
           "start": {
-            "time": 1796176200,
-            "price": 1404.0699462890625
+            "time": 1796188800,
+            "price": 1412.1400146484375
           },
           "end": {
-            "time": 1796181600,
-            "price": 1366.0699462890625
+            "time": 1796262000,
+            "price": 1373.0999755859375
           }
         },
         {
-          "id": "s_sptxn35q",
+          "id": "s_ygt2q49m",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
           "start": {
-            "time": 1796181600,
-            "price": 1366.0699462890625
-          },
-          "end": {
-            "time": 1796193300,
-            "price": 1411.6199951171875
-          }
-        },
-        {
-          "id": "s_5rtzg4zd",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1796193300,
-            "price": 1411.6199951171875
-          },
-          "end": {
-            "time": 1796265300,
-            "price": 1379.469970703125
-          }
-        },
-        {
-          "id": "s_dy2wreyv",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1796265300,
-            "price": 1379.469970703125
+            "time": 1796262000,
+            "price": 1373.0999755859375
           },
           "end": {
             "time": 1796274300,
@@ -2005,7 +1276,7 @@
           }
         },
         {
-          "id": "s_wqfw7lng",
+          "id": "s_imx9ann0",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
@@ -2019,7 +1290,7 @@
           }
         },
         {
-          "id": "s_g0gfqwpe",
+          "id": "s_bzpygb7c",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
@@ -2033,7 +1304,7 @@
           }
         },
         {
-          "id": "s_mvnq70q1",
+          "id": "s_p0d9sx5j",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
@@ -2042,40 +1313,12 @@
             "price": 1416.280029296875
           },
           "end": {
-            "time": 1796362500,
-            "price": 1357.6500244140625
-          }
-        },
-        {
-          "id": "s_wmmtgb60",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1796362500,
-            "price": 1357.6500244140625
-          },
-          "end": {
-            "time": 1796365200,
-            "price": 1380.0699462890625
-          }
-        },
-        {
-          "id": "s_rhkpi0ma",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1796365200,
-            "price": 1380.0699462890625
-          },
-          "end": {
             "time": 1796607900,
             "price": 1347.47998046875
           }
         },
         {
-          "id": "s_en48p37p",
+          "id": "s_ugy0sxim",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
@@ -2089,7 +1332,7 @@
           }
         },
         {
-          "id": "s_chqbu35w",
+          "id": "s_wrhxgkjs",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
@@ -2103,7 +1346,7 @@
           }
         },
         {
-          "id": "s_dehdzfgo",
+          "id": "s_wg9fb3h7",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
@@ -2117,7 +1360,7 @@
           }
         },
         {
-          "id": "s_qjep1hil",
+          "id": "s_bda8d8wy",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
@@ -2126,60 +1369,32 @@
             "price": 1385.77001953125
           },
           "end": {
-            "time": 1796710500,
-            "price": 1354.9200439453125
+            "time": 1796780100,
+            "price": 1348.260009765625
           }
         },
         {
-          "id": "s_vzhr5w0r",
+          "id": "s_yfjf0nc0",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
           "start": {
-            "time": 1796710500,
-            "price": 1354.9200439453125
+            "time": 1796780100,
+            "price": 1348.260009765625
           },
           "end": {
-            "time": 1796781600,
-            "price": 1385.4599609375
+            "time": 1796794800,
+            "price": 1390.300048828125
           }
         },
         {
-          "id": "s_sohvh226",
+          "id": "s_6zrlsfue",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
           "start": {
-            "time": 1796781600,
-            "price": 1385.4599609375
-          },
-          "end": {
-            "time": 1796792700,
-            "price": 1364.219970703125
-          }
-        },
-        {
-          "id": "s_illrof6j",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1796792700,
-            "price": 1364.219970703125
-          },
-          "end": {
-            "time": 1796796600,
-            "price": 1390.4599609375
-          }
-        },
-        {
-          "id": "s_8f9qsltg",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1796796600,
-            "price": 1390.4599609375
+            "time": 1796794800,
+            "price": 1390.300048828125
           },
           "end": {
             "time": 1796867700,
@@ -2187,7 +1402,7 @@
           }
         },
         {
-          "id": "s_jzpyegrx",
+          "id": "s_qhrehpgr",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
@@ -2201,7 +1416,7 @@
           }
         },
         {
-          "id": "s_a0dwekge",
+          "id": "s_gt264gfl",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
@@ -2215,7 +1430,7 @@
           }
         },
         {
-          "id": "s_5x9bgtx9",
+          "id": "s_nz3guoi2",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
@@ -2224,46 +1439,18 @@
             "price": 1327.8199462890625
           },
           "end": {
-            "time": 1796967000,
-            "price": 1352.780029296875
+            "time": 1796971800,
+            "price": 1352.8199462890625
           }
         },
         {
-          "id": "s_gtk2csyw",
+          "id": "s_9fsguhzl",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
           "start": {
-            "time": 1796967000,
-            "price": 1352.780029296875
-          },
-          "end": {
-            "time": 1796970300,
-            "price": 1340.02001953125
-          }
-        },
-        {
-          "id": "s_jtidqkhd",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1796970300,
-            "price": 1340.02001953125
-          },
-          "end": {
-            "time": 1797213300,
-            "price": 1347
-          }
-        },
-        {
-          "id": "s_37igm5be",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1797213300,
-            "price": 1347
+            "time": 1796971800,
+            "price": 1352.8199462890625
           },
           "end": {
             "time": 1797227100,
@@ -2271,7 +1458,7 @@
           }
         },
         {
-          "id": "s_cjlw5moa",
+          "id": "s_u10bdsh8",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
@@ -2280,74 +1467,18 @@
             "price": 1317.93994140625
           },
           "end": {
-            "time": 1797230400,
-            "price": 1336.3399658203125
-          }
-        },
-        {
-          "id": "s_3tudyac1",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1797230400,
-            "price": 1336.3399658203125
-          },
-          "end": {
-            "time": 1797300300,
-            "price": 1318.300048828125
-          }
-        },
-        {
-          "id": "s_ztfzgiwr",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1797300300,
-            "price": 1318.300048828125
-          },
-          "end": {
             "time": 1797303600,
             "price": 1355.27001953125
           }
         },
         {
-          "id": "s_4prig1c0",
+          "id": "s_ggtivxuw",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
           "start": {
             "time": 1797303600,
             "price": 1355.27001953125
-          },
-          "end": {
-            "time": 1797313200,
-            "price": 1336.6600341796875
-          }
-        },
-        {
-          "id": "s_165gd8hg",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1797313200,
-            "price": 1336.6600341796875
-          },
-          "end": {
-            "time": 1797316200,
-            "price": 1353.1500244140625
-          }
-        },
-        {
-          "id": "s_jkwqvxlj",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1797316200,
-            "price": 1353.1500244140625
           },
           "end": {
             "time": 1797385800,
@@ -2355,7 +1486,7 @@
           }
         },
         {
-          "id": "s_u0y39w7z",
+          "id": "s_uc4oleil",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
@@ -2369,7 +1500,7 @@
           }
         },
         {
-          "id": "s_ay5v3h5q",
+          "id": "s_uzirjmpf",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
@@ -2378,40 +1509,12 @@
             "price": 1373.22998046875
           },
           "end": {
-            "time": 1797404400,
-            "price": 1342.6300048828125
-          }
-        },
-        {
-          "id": "s_d4zs95pf",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1797404400,
-            "price": 1342.6300048828125
-          },
-          "end": {
-            "time": 1797474300,
-            "price": 1357.050048828125
-          }
-        },
-        {
-          "id": "s_btbh5hv3",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1797474300,
-            "price": 1357.050048828125
-          },
-          "end": {
             "time": 1797484500,
             "price": 1334.1800537109375
           }
         },
         {
-          "id": "s_9h54psye",
+          "id": "s_1r1l2o0p",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
@@ -2425,7 +1528,7 @@
           }
         },
         {
-          "id": "s_nhruqr7g",
+          "id": "s_lmpejchw",
           "kind": "segment",
           "period": "5m",
           "direction": "down",
@@ -2434,1791 +1537,140 @@
             "price": 1365.1300048828125
           },
           "end": {
-            "time": 1797561900,
-            "price": 1347.52001953125
+            "time": 1797816900,
+            "price": 1333.969970703125
           }
         },
         {
-          "id": "s_qrhvwud7",
+          "id": "s_bmoi0o6t",
           "kind": "segment",
           "period": "5m",
           "direction": "up",
           "start": {
-            "time": 1797561900,
-            "price": 1347.52001953125
+            "time": 1797816900,
+            "price": 1333.969970703125
           },
           "end": {
-            "time": 1797564300,
-            "price": 1352.780029296875
-          }
-        },
-        {
-          "id": "s_0r2xw4j5",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1797564300,
-            "price": 1352.780029296875
-          },
-          "end": {
-            "time": 1797575700,
-            "price": 1336.5400390625
+            "time": 1797823800,
+            "price": 1348.72998046875
           }
         }
       ],
       "zhongshus": [
         {
-          "id": "s_91flbfj3",
-          "kind": "zhongshu",
-          "segmentIds": [],
-          "startTime": 1791515700,
-          "endTime": 1791869700,
-          "low": 1431.0699462890625,
-          "high": 1466.8800048828125,
-          "points": [
-            {
-              "time": 1791515700,
-              "price": 1466.8800048828125
-            },
-            {
-              "time": 1791869700,
-              "price": 1431.0699462890625
-            }
-          ]
-        },
-        {
-          "id": "s_fpmb7y3s",
+          "id": "s_4qoh2hpm",
           "kind": "zhongshu",
           "segmentIds": [
-            "s_voajr2kn",
-            "s_gk6i3i3e",
-            "s_3kv0rt15"
+            "s_stag5cif",
+            "s_yy3gb509",
+            "s_0uab2nyc",
+            "s_nccy828k",
+            "s_h5h2dhr2",
+            "s_zp0i1drg",
+            "s_l2rsr7mq"
           ],
-          "startTime": 1795570500,
-          "endTime": 1795659900,
-          "low": 1202,
-          "high": 1202.31005859375,
+          "startTime": 1793845500,
+          "endTime": 1794366000,
+          "low": 1245.510009765625,
+          "high": 1288.3800048828125,
           "points": [
             {
-              "time": 1795570500,
-              "price": 1202.31005859375
+              "time": 1793845500,
+              "price": 1288.3800048828125
             },
             {
-              "time": 1795659900,
-              "price": 1202
+              "time": 1794366000,
+              "price": 1245.510009765625
             }
           ],
           "baseSegmentIds": [
-            "s_voajr2kn",
-            "s_gk6i3i3e",
-            "s_3kv0rt15"
+            "s_stag5cif",
+            "s_yy3gb509",
+            "s_0uab2nyc"
           ]
         },
         {
-          "id": "s_yw5qtmaq",
+          "id": "s_ysh25he7",
           "kind": "zhongshu",
           "segmentIds": [
-            "s_wmmtgb60",
-            "s_rhkpi0ma",
-            "s_en48p37p"
-          ],
-          "startTime": 1796362500,
-          "endTime": 1796612700,
-          "low": 1357.6500244140625,
-          "high": 1376.6400146484375,
-          "points": [
-            {
-              "time": 1796362500,
-              "price": 1376.6400146484375
-            },
-            {
-              "time": 1796612700,
-              "price": 1357.6500244140625
-            }
-          ],
-          "baseSegmentIds": [
-            "s_wmmtgb60",
-            "s_rhkpi0ma",
-            "s_en48p37p"
-          ]
-        },
-        {
-          "id": "s_6wq4pklz",
-          "kind": "zhongshu",
-          "segmentIds": [
-            "s_qjep1hil",
-            "s_vzhr5w0r",
-            "s_sohvh226"
+            "s_bda8d8wy",
+            "s_yfjf0nc0",
+            "s_6zrlsfue"
           ],
           "startTime": 1796706300,
-          "endTime": 1796792700,
-          "low": 1358.27001953125,
-          "high": 1385.4599609375,
+          "endTime": 1796867700,
+          "low": 1376.5899658203125,
+          "high": 1385.77001953125,
           "points": [
             {
               "time": 1796706300,
-              "price": 1385.4599609375
+              "price": 1385.77001953125
             },
             {
-              "time": 1796792700,
-              "price": 1358.27001953125
+              "time": 1796867700,
+              "price": 1376.5899658203125
             }
           ],
           "baseSegmentIds": [
-            "s_qjep1hil",
-            "s_vzhr5w0r",
-            "s_sohvh226"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "preset_hk04i5jn",
-      "name": "1分钟同级别分解",
-      "segments": [
-        {
-          "id": "s_1waghkvg",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1793686800,
-            "price": 1132.3299560546875
-          },
-          "end": {
-            "time": 1793759100,
-            "price": 1168.6199951171875
-          }
-        },
-        {
-          "id": "s_6c2g1ysk",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1793759100,
-            "price": 1168.6199951171875
-          },
-          "end": {
-            "time": 1793761800,
-            "price": 1151.1800537109375
-          }
-        },
-        {
-          "id": "s_zpx5x3ry",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1793761800,
-            "price": 1151.1800537109375
-          },
-          "end": {
-            "time": 1793772600,
-            "price": 1264.0699462890625
-          }
-        },
-        {
-          "id": "s_u5du7qb9",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1793772600,
-            "price": 1264.0699462890625
-          },
-          "end": {
-            "time": 1793842500,
-            "price": 1236.010009765625
-          }
-        },
-        {
-          "id": "s_1b1jpvyc",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1793842500,
-            "price": 1236.010009765625
-          },
-          "end": {
-            "time": 1793845500,
-            "price": 1329.1400146484375
-          }
-        },
-        {
-          "id": "s_s8ist8i9",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1793845500,
-            "price": 1329.1400146484375
-          },
-          "end": {
-            "time": 1793928900,
-            "price": 1219.530029296875
-          }
-        },
-        {
-          "id": "s_c5numk2t",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1793928900,
-            "price": 1219.530029296875
-          },
-          "end": {
-            "time": 1793933400,
-            "price": 1288.3800048828125
-          }
-        },
-        {
-          "id": "s_eud7e1vp",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1793933400,
-            "price": 1288.3800048828125
-          },
-          "end": {
-            "time": 1793948100,
-            "price": 1245.510009765625
-          }
-        },
-        {
-          "id": "s_6xvp2jp3",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1793948100,
-            "price": 1245.510009765625
-          },
-          "end": {
-            "time": 1794190200,
-            "price": 1277.3399658203125
-          }
-        },
-        {
-          "id": "s_clkte4rf",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794190200,
-            "price": 1277.3399658203125
-          },
-          "end": {
-            "time": 1794201300,
-            "price": 1252.6199951171875
-          }
-        },
-        {
-          "id": "s_2bjausd9",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1794201300,
-            "price": 1252.6199951171875
-          },
-          "end": {
-            "time": 1794274500,
-            "price": 1291.0899658203125
-          }
-        },
-        {
-          "id": "s_5fhcp4ae",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794274500,
-            "price": 1291.0899658203125
-          },
-          "end": {
-            "time": 1794287100,
-            "price": 1268.8499755859375
-          }
-        },
-        {
-          "id": "s_dyvcmtmo",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1794287100,
-            "price": 1268.8499755859375
-          },
-          "end": {
-            "time": 1794361800,
-            "price": 1275.800048828125
-          }
-        },
-        {
-          "id": "s_o6pagscu",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794361800,
-            "price": 1275.800048828125
-          },
-          "end": {
-            "time": 1794366000,
-            "price": 1254.25
-          }
-        },
-        {
-          "id": "s_32h2z0ve",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1794366000,
-            "price": 1254.25
-          },
-          "end": {
-            "time": 1794450000,
-            "price": 1364.8800048828125
-          }
-        },
-        {
-          "id": "s_1v1zs8l3",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794450000,
-            "price": 1364.8800048828125
-          },
-          "end": {
-            "time": 1794462900,
-            "price": 1306.97998046875
-          }
-        },
-        {
-          "id": "s_7uu9ltm1",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1794462900,
-            "price": 1306.97998046875
-          },
-          "end": {
-            "time": 1794535500,
-            "price": 1342.1300048828125
-          }
-        },
-        {
-          "id": "s_mjky12tx",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794535500,
-            "price": 1342.1300048828125
-          },
-          "end": {
-            "time": 1794794700,
-            "price": 1223.8499755859375
-          }
-        },
-        {
-          "id": "s_k4qlfbui",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1794794700,
-            "price": 1223.8499755859375
-          },
-          "end": {
-            "time": 1794799800,
-            "price": 1247.77001953125
-          }
-        },
-        {
-          "id": "s_t9aq8own",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794799800,
-            "price": 1247.77001953125
-          },
-          "end": {
-            "time": 1794811500,
-            "price": 1200.550048828125
-          }
-        },
-        {
-          "id": "s_n7ti0k4d",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1794811500,
-            "price": 1200.550048828125
-          },
-          "end": {
-            "time": 1794885300,
-            "price": 1255.43994140625
-          }
-        },
-        {
-          "id": "s_la57hrji",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794885300,
-            "price": 1255.43994140625
-          },
-          "end": {
-            "time": 1794897600,
-            "price": 1206.010009765625
-          }
-        },
-        {
-          "id": "s_1wu2is95",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1794897600,
-            "price": 1206.010009765625
-          },
-          "end": {
-            "time": 1794967800,
-            "price": 1249.969970703125
-          }
-        },
-        {
-          "id": "s_otthkvbq",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794967800,
-            "price": 1249.969970703125
-          },
-          "end": {
-            "time": 1794978600,
-            "price": 1220.300048828125
-          }
-        },
-        {
-          "id": "s_aougzlb4",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1794978600,
-            "price": 1220.300048828125
-          },
-          "end": {
-            "time": 1794981300,
-            "price": 1259.93994140625
-          }
-        },
-        {
-          "id": "s_m47tuyut",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794981300,
-            "price": 1259.93994140625
-          },
-          "end": {
-            "time": 1795053000,
-            "price": 1220.3800048828125
-          }
-        },
-        {
-          "id": "s_u9q0ni1f",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795053000,
-            "price": 1220.3800048828125
-          },
-          "end": {
-            "time": 1795065300,
-            "price": 1274.8499755859375
-          }
-        },
-        {
-          "id": "s_4jrqajox",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1795065300,
-            "price": 1274.8499755859375
-          },
-          "end": {
-            "time": 1795068900,
-            "price": 1251.010009765625
-          }
-        },
-        {
-          "id": "s_u3r9m0l1",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795068900,
-            "price": 1251.010009765625
-          },
-          "end": {
-            "time": 1795071000,
-            "price": 1276.780029296875
-          }
-        },
-        {
-          "id": "s_vnhl1jw6",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1795071000,
-            "price": 1276.780029296875
-          },
-          "end": {
-            "time": 1795144500,
-            "price": 1223.7900390625
-          }
-        },
-        {
-          "id": "s_p140iw4r",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795144500,
-            "price": 1223.7900390625
-          },
-          "end": {
-            "time": 1795156500,
-            "price": 1243.1500244140625
-          }
-        },
-        {
-          "id": "s_52u4vxor",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1795156500,
-            "price": 1243.1500244140625
-          },
-          "end": {
-            "time": 1795402500,
-            "price": 1177.8499755859375
-          }
-        },
-        {
-          "id": "s_1x3vmbl8",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795402500,
-            "price": 1177.8499755859375
-          },
-          "end": {
-            "time": 1795413000,
-            "price": 1243.1600341796875
-          }
-        },
-        {
-          "id": "s_j2w9wugx",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1795413000,
-            "price": 1243.1600341796875
-          },
-          "end": {
-            "time": 1795416900,
-            "price": 1222.3199462890625
-          }
-        },
-        {
-          "id": "s_dpv0sf12",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795416900,
-            "price": 1222.3199462890625
-          },
-          "end": {
-            "time": 1795486500,
-            "price": 1278.489990234375
-          }
-        },
-        {
-          "id": "s_v88twtpz",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1795486500,
-            "price": 1278.489990234375
-          },
-          "end": {
-            "time": 1795496700,
-            "price": 1257.43994140625
-          }
-        },
-        {
-          "id": "s_e762d0s8",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795496700,
-            "price": 1257.43994140625
-          },
-          "end": {
-            "time": 1795499400,
-            "price": 1271.43994140625
-          }
-        },
-        {
-          "id": "s_1vvpaht3",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1795499400,
-            "price": 1271.43994140625
-          },
-          "end": {
-            "time": 1795570500,
-            "price": 1202
-          }
-        },
-        {
-          "id": "s_voajr2kn",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795570500,
-            "price": 1202
-          },
-          "end": {
-            "time": 1795577400,
-            "price": 1226.8299560546875
-          }
-        },
-        {
-          "id": "s_gk6i3i3e",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1795577400,
-            "price": 1226.8299560546875
-          },
-          "end": {
-            "time": 1795657500,
-            "price": 1166.5699462890625
-          }
-        },
-        {
-          "id": "s_3kv0rt15",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795657500,
-            "price": 1166.5699462890625
-          },
-          "end": {
-            "time": 1795659900,
-            "price": 1202.31005859375
-          }
-        },
-        {
-          "id": "s_zu867rh2",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1795659900,
-            "price": 1202.31005859375
-          },
-          "end": {
-            "time": 1795674300,
-            "price": 1156.5699462890625
-          }
-        },
-        {
-          "id": "s_vf2pwyu0",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795674300,
-            "price": 1156.5699462890625
-          },
-          "end": {
-            "time": 1795762500,
-            "price": 1347.6199951171875
-          }
-        },
-        {
-          "id": "s_7cars45p",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1796871600,
-            "price": 1475.0400390625
-          },
-          "end": {
-            "time": 1796957400,
-            "price": 1327.8199462890625
-          }
-        },
-        {
-          "id": "s_61kzxoje",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1796957400,
-            "price": 1327.8199462890625
-          },
-          "end": {
-            "time": 1796967000,
-            "price": 1352.780029296875
-          }
-        },
-        {
-          "id": "s_uedrpw6u",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1796967000,
-            "price": 1352.780029296875
-          },
-          "end": {
-            "time": 1796970300,
-            "price": 1340.02001953125
-          }
-        },
-        {
-          "id": "s_grntn78x",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1796970300,
-            "price": 1340.02001953125
-          },
-          "end": {
-            "time": 1797213300,
-            "price": 1347
-          }
-        },
-        {
-          "id": "s_id0fboy3",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1797213300,
-            "price": 1347
-          },
-          "end": {
-            "time": 1797227100,
-            "price": 1317.93994140625
-          }
-        },
-        {
-          "id": "s_jgv0l6wp",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1797227100,
-            "price": 1317.93994140625
-          },
-          "end": {
-            "time": 1797230400,
-            "price": 1336.3399658203125
-          }
-        },
-        {
-          "id": "s_kb749c8q",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1797230400,
-            "price": 1336.3399658203125
-          },
-          "end": {
-            "time": 1797300300,
-            "price": 1318.300048828125
-          }
-        },
-        {
-          "id": "s_moj20diy",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1797300300,
-            "price": 1318.300048828125
-          },
-          "end": {
-            "time": 1797303600,
-            "price": 1355.27001953125
-          }
-        },
-        {
-          "id": "s_d7y2hw3q",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1797303600,
-            "price": 1355.27001953125
-          },
-          "end": {
-            "time": 1797313200,
-            "price": 1336.6600341796875
-          }
-        },
-        {
-          "id": "s_sfqi9f82",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1797313200,
-            "price": 1336.6600341796875
-          },
-          "end": {
-            "time": 1797316200,
-            "price": 1353.1500244140625
-          }
-        },
-        {
-          "id": "s_997dbf2n",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1797316200,
-            "price": 1353.1500244140625
-          },
-          "end": {
-            "time": 1797385800,
-            "price": 1322.800048828125
-          }
-        },
-        {
-          "id": "s_qfx2twmv",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1797385800,
-            "price": 1322.800048828125
-          },
-          "end": {
-            "time": 1797391500,
-            "price": 1373.22998046875
-          }
-        },
-        {
-          "id": "s_kbdyjl86",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1797391500,
-            "price": 1373.22998046875
-          },
-          "end": {
-            "time": 1797404400,
-            "price": 1342.6300048828125
-          }
-        },
-        {
-          "id": "s_4wlq35de",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1797404400,
-            "price": 1342.6300048828125
-          },
-          "end": {
-            "time": 1797474300,
-            "price": 1357.050048828125
-          }
-        },
-        {
-          "id": "s_tsy8iz2e",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1797474300,
-            "price": 1357.050048828125
-          },
-          "end": {
-            "time": 1797484500,
-            "price": 1334.1800537109375
-          }
-        },
-        {
-          "id": "s_chbunzm9",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1797484500,
-            "price": 1334.1800537109375
-          },
-          "end": {
-            "time": 1797558600,
-            "price": 1365.1300048828125
-          }
-        }
-      ],
-      "zhongshus": [
-        {
-          "id": "s_91flbfj3",
-          "kind": "zhongshu",
-          "segmentIds": [],
-          "startTime": 1791515700,
-          "endTime": 1791869700,
-          "low": 1431.0699462890625,
-          "high": 1466.8800048828125,
-          "points": [
-            {
-              "time": 1791515700,
-              "price": 1466.8800048828125
-            },
-            {
-              "time": 1791869700,
-              "price": 1431.0699462890625
-            }
+            "s_bda8d8wy",
+            "s_yfjf0nc0",
+            "s_6zrlsfue"
           ]
         },
         {
-          "id": "s_fpmb7y3s",
+          "id": "s_3gzeq0uh",
           "kind": "zhongshu",
           "segmentIds": [
-            "s_voajr2kn",
-            "s_gk6i3i3e",
-            "s_3kv0rt15"
+            "s_ggtivxuw",
+            "s_uc4oleil",
+            "s_uzirjmpf"
           ],
-          "startTime": 1795570500,
-          "endTime": 1795659900,
-          "low": 1202,
-          "high": 1202.31005859375,
+          "startTime": 1797303600,
+          "endTime": 1797484500,
+          "low": 1334.1800537109375,
+          "high": 1355.27001953125,
           "points": [
             {
-              "time": 1795570500,
-              "price": 1202.31005859375
+              "time": 1797303600,
+              "price": 1355.27001953125
             },
             {
-              "time": 1795659900,
-              "price": 1202
+              "time": 1797484500,
+              "price": 1334.1800537109375
             }
           ],
           "baseSegmentIds": [
-            "s_voajr2kn",
-            "s_gk6i3i3e",
-            "s_3kv0rt15"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "preset_gy4eorr1",
-      "name": "5分钟同级别分解",
-      "segments": [
-        {
-          "id": "s_1waghkvg",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1793686800,
-            "price": 1132.3299560546875
-          },
-          "end": {
-            "time": 1793759100,
-            "price": 1168.6199951171875
-          }
-        },
-        {
-          "id": "s_6c2g1ysk",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1793759100,
-            "price": 1168.6199951171875
-          },
-          "end": {
-            "time": 1793761800,
-            "price": 1151.1800537109375
-          }
-        },
-        {
-          "id": "s_zpx5x3ry",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1793761800,
-            "price": 1151.1800537109375
-          },
-          "end": {
-            "time": 1793772600,
-            "price": 1264.0699462890625
-          }
-        },
-        {
-          "id": "s_u5du7qb9",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1793772600,
-            "price": 1264.0699462890625
-          },
-          "end": {
-            "time": 1793842500,
-            "price": 1236.010009765625
-          }
-        },
-        {
-          "id": "s_1b1jpvyc",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1793842500,
-            "price": 1236.010009765625
-          },
-          "end": {
-            "time": 1793845500,
-            "price": 1329.1400146484375
-          }
-        },
-        {
-          "id": "s_s8ist8i9",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1793845500,
-            "price": 1329.1400146484375
-          },
-          "end": {
-            "time": 1793928900,
-            "price": 1219.530029296875
-          }
-        },
-        {
-          "id": "s_c5numk2t",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1793928900,
-            "price": 1219.530029296875
-          },
-          "end": {
-            "time": 1793933400,
-            "price": 1288.3800048828125
-          }
-        },
-        {
-          "id": "s_eud7e1vp",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1793933400,
-            "price": 1288.3800048828125
-          },
-          "end": {
-            "time": 1793948100,
-            "price": 1245.510009765625
-          }
-        },
-        {
-          "id": "s_6xvp2jp3",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1793948100,
-            "price": 1245.510009765625
-          },
-          "end": {
-            "time": 1794190200,
-            "price": 1277.3399658203125
-          }
-        },
-        {
-          "id": "s_clkte4rf",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794190200,
-            "price": 1277.3399658203125
-          },
-          "end": {
-            "time": 1794201300,
-            "price": 1252.6199951171875
-          }
-        },
-        {
-          "id": "s_2bjausd9",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1794201300,
-            "price": 1252.6199951171875
-          },
-          "end": {
-            "time": 1794274500,
-            "price": 1291.0899658203125
-          }
-        },
-        {
-          "id": "s_5fhcp4ae",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794274500,
-            "price": 1291.0899658203125
-          },
-          "end": {
-            "time": 1794287100,
-            "price": 1268.8499755859375
-          }
-        },
-        {
-          "id": "s_dyvcmtmo",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1794287100,
-            "price": 1268.8499755859375
-          },
-          "end": {
-            "time": 1794361800,
-            "price": 1275.800048828125
-          }
-        },
-        {
-          "id": "s_o6pagscu",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794361800,
-            "price": 1275.800048828125
-          },
-          "end": {
-            "time": 1794366000,
-            "price": 1254.25
-          }
-        },
-        {
-          "id": "s_32h2z0ve",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1794366000,
-            "price": 1254.25
-          },
-          "end": {
-            "time": 1794450000,
-            "price": 1364.8800048828125
-          }
-        },
-        {
-          "id": "s_1v1zs8l3",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794450000,
-            "price": 1364.8800048828125
-          },
-          "end": {
-            "time": 1794462900,
-            "price": 1306.97998046875
-          }
-        },
-        {
-          "id": "s_7uu9ltm1",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1794462900,
-            "price": 1306.97998046875
-          },
-          "end": {
-            "time": 1794535500,
-            "price": 1342.1300048828125
-          }
-        },
-        {
-          "id": "s_mjky12tx",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794535500,
-            "price": 1342.1300048828125
-          },
-          "end": {
-            "time": 1794794700,
-            "price": 1223.8499755859375
-          }
-        },
-        {
-          "id": "s_k4qlfbui",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1794794700,
-            "price": 1223.8499755859375
-          },
-          "end": {
-            "time": 1794799800,
-            "price": 1247.77001953125
-          }
-        },
-        {
-          "id": "s_t9aq8own",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794799800,
-            "price": 1247.77001953125
-          },
-          "end": {
-            "time": 1794811500,
-            "price": 1200.550048828125
-          }
-        },
-        {
-          "id": "s_n7ti0k4d",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1794811500,
-            "price": 1200.550048828125
-          },
-          "end": {
-            "time": 1794885300,
-            "price": 1255.43994140625
-          }
-        },
-        {
-          "id": "s_la57hrji",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794885300,
-            "price": 1255.43994140625
-          },
-          "end": {
-            "time": 1794897600,
-            "price": 1206.010009765625
-          }
-        },
-        {
-          "id": "s_1wu2is95",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1794897600,
-            "price": 1206.010009765625
-          },
-          "end": {
-            "time": 1794967800,
-            "price": 1249.969970703125
-          }
-        },
-        {
-          "id": "s_otthkvbq",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794967800,
-            "price": 1249.969970703125
-          },
-          "end": {
-            "time": 1794978600,
-            "price": 1220.300048828125
-          }
-        },
-        {
-          "id": "s_aougzlb4",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1794978600,
-            "price": 1220.300048828125
-          },
-          "end": {
-            "time": 1794981300,
-            "price": 1259.93994140625
-          }
-        },
-        {
-          "id": "s_m47tuyut",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1794981300,
-            "price": 1259.93994140625
-          },
-          "end": {
-            "time": 1795053000,
-            "price": 1220.3800048828125
-          }
-        },
-        {
-          "id": "s_u9q0ni1f",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795053000,
-            "price": 1220.3800048828125
-          },
-          "end": {
-            "time": 1795065300,
-            "price": 1274.8499755859375
-          }
-        },
-        {
-          "id": "s_4jrqajox",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1795065300,
-            "price": 1274.8499755859375
-          },
-          "end": {
-            "time": 1795068900,
-            "price": 1251.010009765625
-          }
-        },
-        {
-          "id": "s_u3r9m0l1",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795068900,
-            "price": 1251.010009765625
-          },
-          "end": {
-            "time": 1795071000,
-            "price": 1276.780029296875
-          }
-        },
-        {
-          "id": "s_vnhl1jw6",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1795071000,
-            "price": 1276.780029296875
-          },
-          "end": {
-            "time": 1795144500,
-            "price": 1223.7900390625
-          }
-        },
-        {
-          "id": "s_p140iw4r",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795144500,
-            "price": 1223.7900390625
-          },
-          "end": {
-            "time": 1795156500,
-            "price": 1243.1500244140625
-          }
-        },
-        {
-          "id": "s_52u4vxor",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1795156500,
-            "price": 1243.1500244140625
-          },
-          "end": {
-            "time": 1795402500,
-            "price": 1177.8499755859375
-          }
-        },
-        {
-          "id": "s_1x3vmbl8",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795402500,
-            "price": 1177.8499755859375
-          },
-          "end": {
-            "time": 1795413000,
-            "price": 1243.1600341796875
-          }
-        },
-        {
-          "id": "s_j2w9wugx",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1795413000,
-            "price": 1243.1600341796875
-          },
-          "end": {
-            "time": 1795416900,
-            "price": 1222.3199462890625
-          }
-        },
-        {
-          "id": "s_dpv0sf12",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795416900,
-            "price": 1222.3199462890625
-          },
-          "end": {
-            "time": 1795486500,
-            "price": 1278.489990234375
-          }
-        },
-        {
-          "id": "s_v88twtpz",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1795486500,
-            "price": 1278.489990234375
-          },
-          "end": {
-            "time": 1795496700,
-            "price": 1257.43994140625
-          }
-        },
-        {
-          "id": "s_e762d0s8",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795496700,
-            "price": 1257.43994140625
-          },
-          "end": {
-            "time": 1795499400,
-            "price": 1271.43994140625
-          }
-        },
-        {
-          "id": "s_1vvpaht3",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1795499400,
-            "price": 1271.43994140625
-          },
-          "end": {
-            "time": 1795570500,
-            "price": 1202
-          }
-        },
-        {
-          "id": "s_voajr2kn",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795570500,
-            "price": 1202
-          },
-          "end": {
-            "time": 1795577400,
-            "price": 1226.8299560546875
-          }
-        },
-        {
-          "id": "s_gk6i3i3e",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1795577400,
-            "price": 1226.8299560546875
-          },
-          "end": {
-            "time": 1795657500,
-            "price": 1166.5699462890625
-          }
-        },
-        {
-          "id": "s_3kv0rt15",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795657500,
-            "price": 1166.5699462890625
-          },
-          "end": {
-            "time": 1795659900,
-            "price": 1202.31005859375
-          }
-        },
-        {
-          "id": "s_zu867rh2",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1795659900,
-            "price": 1202.31005859375
-          },
-          "end": {
-            "time": 1795674300,
-            "price": 1156.5699462890625
-          }
-        },
-        {
-          "id": "s_vf2pwyu0",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1795674300,
-            "price": 1156.5699462890625
-          },
-          "end": {
-            "time": 1795762500,
-            "price": 1347.6199951171875
-          }
-        },
-        {
-          "id": "s_7cars45p",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1796871600,
-            "price": 1475.0400390625
-          },
-          "end": {
-            "time": 1796957400,
-            "price": 1327.8199462890625
-          }
-        },
-        {
-          "id": "s_re0i76s7",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1796957400,
-            "price": 1327.8199462890625
-          },
-          "end": {
-            "time": 1796971800,
-            "price": 1352.8199462890625
-          }
-        },
-        {
-          "id": "s_vq3z3qsh",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1796971800,
-            "price": 1352.8199462890625
-          },
-          "end": {
-            "time": 1797227100,
-            "price": 1317.93994140625
-          }
-        },
-        {
-          "id": "s_t4xxr4m7",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1797227100,
-            "price": 1317.93994140625
-          },
-          "end": {
-            "time": 1797303600,
-            "price": 1355.27001953125
-          }
-        },
-        {
-          "id": "s_e0u3dohc",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1797303600,
-            "price": 1355.27001953125
-          },
-          "end": {
-            "time": 1797385800,
-            "price": 1322.800048828125
-          }
-        },
-        {
-          "id": "s_9okbcb9i",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1797385800,
-            "price": 1322.800048828125
-          },
-          "end": {
-            "time": 1797391500,
-            "price": 1373.22998046875
-          }
-        },
-        {
-          "id": "s_8dy84d1n",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "down",
-          "start": {
-            "time": 1797391500,
-            "price": 1373.22998046875
-          },
-          "end": {
-            "time": 1797484500,
-            "price": 1334.1800537109375
-          }
-        },
-        {
-          "id": "s_obsmqpbx",
-          "kind": "segment",
-          "period": "5m",
-          "direction": "up",
-          "start": {
-            "time": 1797484500,
-            "price": 1334.1800537109375
-          },
-          "end": {
-            "time": 1797558600,
-            "price": 1365.1300048828125
-          }
-        }
-      ],
-      "zhongshus": [
-        {
-          "id": "s_91flbfj3",
-          "kind": "zhongshu",
-          "segmentIds": [],
-          "startTime": 1791515700,
-          "endTime": 1791869700,
-          "low": 1431.0699462890625,
-          "high": 1466.8800048828125,
-          "points": [
-            {
-              "time": 1791515700,
-              "price": 1466.8800048828125
-            },
-            {
-              "time": 1791869700,
-              "price": 1431.0699462890625
-            }
+            "s_ggtivxuw",
+            "s_uc4oleil",
+            "s_uzirjmpf"
           ]
         },
         {
-          "id": "s_fpmb7y3s",
+          "id": "s_e448cgqc",
           "kind": "zhongshu",
           "segmentIds": [
-            "s_voajr2kn",
-            "s_gk6i3i3e",
-            "s_3kv0rt15"
+            "s_iz40c21g",
+            "s_iggksuur",
+            "s_qpp66drz"
           ],
-          "startTime": 1795570500,
-          "endTime": 1795659900,
-          "low": 1202,
-          "high": 1202.31005859375,
+          "startTime": 1796015100,
+          "endTime": 1796107800,
+          "low": 1376.72998046875,
+          "high": 1399.3699951171875,
           "points": [
             {
-              "time": 1795570500,
-              "price": 1202.31005859375
+              "time": 1796015100,
+              "price": 1399.3699951171875
             },
             {
-              "time": 1795659900,
-              "price": 1202
+              "time": 1796107800,
+              "price": 1376.72998046875
             }
           ],
           "baseSegmentIds": [
-            "s_voajr2kn",
-            "s_gk6i3i3e",
-            "s_3kv0rt15"
+            "s_iz40c21g",
+            "s_iggksuur",
+            "s_qpp66drz"
           ]
         }
       ]
@@ -4228,262 +1680,6 @@
   "presetName": "",
   "a0Period": "1m",
   "bars": [
-    {
-      "time": 1791769500,
-      "open": 1443.81005859375,
-      "high": 1452.8199462890625,
-      "low": 1432.2099609375,
-      "close": 1439.52001953125,
-      "volume": 116548200.0
-    },
-    {
-      "time": 1791770400,
-      "open": 1439.3900146484375,
-      "high": 1449.0400390625,
-      "low": 1437.4200439453125,
-      "close": 1438.739990234375,
-      "volume": 62650144.0
-    },
-    {
-      "time": 1791771300,
-      "open": 1438.530029296875,
-      "high": 1439.8900146484375,
-      "low": 1431.0699462890625,
-      "close": 1439.8900146484375,
-      "volume": 49352072.0
-    },
-    {
-      "time": 1791772200,
-      "open": 1440.1199951171875,
-      "high": 1473.43994140625,
-      "low": 1440.1199951171875,
-      "close": 1465.489990234375,
-      "volume": 79011496.0
-    },
-    {
-      "time": 1791773100,
-      "open": 1465.7900390625,
-      "high": 1466.1500244140625,
-      "low": 1448.4599609375,
-      "close": 1449.0999755859375,
-      "volume": 37182120.0
-    },
-    {
-      "time": 1791774000,
-      "open": 1449.1300048828125,
-      "high": 1452.489990234375,
-      "low": 1443.030029296875,
-      "close": 1444.489990234375,
-      "volume": 25862774.0
-    },
-    {
-      "time": 1791774900,
-      "open": 1444.6199951171875,
-      "high": 1449.030029296875,
-      "low": 1443.489990234375,
-      "close": 1448.43994140625,
-      "volume": 20667736.0
-    },
-    {
-      "time": 1791775800,
-      "open": 1448.6500244140625,
-      "high": 1448.6500244140625,
-      "low": 1440.72998046875,
-      "close": 1445.949951171875,
-      "volume": 18723596.0
-    },
-    {
-      "time": 1791782100,
-      "open": 1446.52001953125,
-      "high": 1447.6099853515625,
-      "low": 1438.3599853515625,
-      "close": 1442.75,
-      "volume": 24585758.0
-    },
-    {
-      "time": 1791783000,
-      "open": 1443.1700439453125,
-      "high": 1447.1700439453125,
-      "low": 1437.3299560546875,
-      "close": 1438.050048828125,
-      "volume": 19844816.0
-    },
-    {
-      "time": 1791783900,
-      "open": 1438.050048828125,
-      "high": 1438.93994140625,
-      "low": 1433.06005859375,
-      "close": 1433.199951171875,
-      "volume": 22525756.0
-    },
-    {
-      "time": 1791784800,
-      "open": 1433.280029296875,
-      "high": 1438.8199462890625,
-      "low": 1432.8900146484375,
-      "close": 1434.27001953125,
-      "volume": 22094856.0
-    },
-    {
-      "time": 1791785700,
-      "open": 1434.3399658203125,
-      "high": 1434.949951171875,
-      "low": 1429.06005859375,
-      "close": 1429.06005859375,
-      "volume": 25127464.0
-    },
-    {
-      "time": 1791786600,
-      "open": 1428.8800048828125,
-      "high": 1430.0999755859375,
-      "low": 1425.8699951171875,
-      "close": 1429.8199462890625,
-      "volume": 30759052.0
-    },
-    {
-      "time": 1791787500,
-      "open": 1429.6700439453125,
-      "high": 1435.3800048828125,
-      "low": 1426.9100341796875,
-      "close": 1427.0799560546875,
-      "volume": 38952856.0
-    },
-    {
-      "time": 1791788400,
-      "open": 1427.1400146484375,
-      "high": 1431.1800537109375,
-      "low": 1425.31005859375,
-      "close": 1426.719970703125,
-      "volume": 52283188.0
-    },
-    {
-      "time": 1791855900,
-      "open": 1389.530029296875,
-      "high": 1397.75,
-      "low": 1376.1800537109375,
-      "close": 1376.6199951171875,
-      "volume": 149657936.0
-    },
-    {
-      "time": 1791856800,
-      "open": 1376.989990234375,
-      "high": 1402.6800537109375,
-      "low": 1375.3299560546875,
-      "close": 1401.81005859375,
-      "volume": 86363816.0
-    },
-    {
-      "time": 1791857700,
-      "open": 1401.9599609375,
-      "high": 1415.489990234375,
-      "low": 1393.1099853515625,
-      "close": 1409.1600341796875,
-      "volume": 66054292.0
-    },
-    {
-      "time": 1791858600,
-      "open": 1409.3699951171875,
-      "high": 1409.969970703125,
-      "low": 1395.949951171875,
-      "close": 1396.1300048828125,
-      "volume": 37302872.0
-    },
-    {
-      "time": 1791859500,
-      "open": 1396.06005859375,
-      "high": 1408.27001953125,
-      "low": 1392.719970703125,
-      "close": 1398.75,
-      "volume": 35177928.0
-    },
-    {
-      "time": 1791860400,
-      "open": 1398.3499755859375,
-      "high": 1398.8800048828125,
-      "low": 1391.5799560546875,
-      "close": 1395.06005859375,
-      "volume": 24460736.0
-    },
-    {
-      "time": 1791861300,
-      "open": 1394.6199951171875,
-      "high": 1396.1500244140625,
-      "low": 1388.56005859375,
-      "close": 1392.5,
-      "volume": 22099264.0
-    },
-    {
-      "time": 1791862200,
-      "open": 1392.4300537109375,
-      "high": 1417.0699462890625,
-      "low": 1390.989990234375,
-      "close": 1417.0699462890625,
-      "volume": 30778832.0
-    },
-    {
-      "time": 1791868500,
-      "open": 1420.1400146484375,
-      "high": 1437.75,
-      "low": 1418.449951171875,
-      "close": 1433.510009765625,
-      "volume": 74420832.0
-    },
-    {
-      "time": 1791869400,
-      "open": 1432.5,
-      "high": 1443.8699951171875,
-      "low": 1430.0999755859375,
-      "close": 1442.3199462890625,
-      "volume": 46831672.0
-    },
-    {
-      "time": 1791870300,
-      "open": 1442.4200439453125,
-      "high": 1447.18994140625,
-      "low": 1433.81005859375,
-      "close": 1435.68994140625,
-      "volume": 40625440.0
-    },
-    {
-      "time": 1791871200,
-      "open": 1435.9000244140625,
-      "high": 1441.199951171875,
-      "low": 1434.739990234375,
-      "close": 1438.550048828125,
-      "volume": 28164140.0
-    },
-    {
-      "time": 1791872100,
-      "open": 1438.469970703125,
-      "high": 1441.1700439453125,
-      "low": 1431.06005859375,
-      "close": 1431.06005859375,
-      "volume": 25701704.0
-    },
-    {
-      "time": 1791873000,
-      "open": 1431.1700439453125,
-      "high": 1435.02001953125,
-      "low": 1426.18994140625,
-      "close": 1426.3800048828125,
-      "volume": 26503708.0
-    },
-    {
-      "time": 1791873900,
-      "open": 1426.3900146484375,
-      "high": 1429.469970703125,
-      "low": 1422.56005859375,
-      "close": 1422.56005859375,
-      "volume": 33346020.0
-    },
-    {
-      "time": 1791874800,
-      "open": 1422.3399658203125,
-      "high": 1427.1800537109375,
-      "low": 1421.8800048828125,
-      "close": 1427.1800537109375,
-      "volume": 42311636.0
-    },
     {
       "time": 1791942300,
       "open": 1419.4599609375,
@@ -10627,6 +7823,262 @@
       "low": 1338.22998046875,
       "close": 1343.9000244140625,
       "volume": 75023912.0
+    },
+    {
+      "time": 1797817500,
+      "open": 1340.52001953125,
+      "high": 1342.1600341796875,
+      "low": 1333.969970703125,
+      "close": 1340.8599853515625,
+      "volume": 146403760.0
+    },
+    {
+      "time": 1797818400,
+      "open": 1340.81005859375,
+      "high": 1345.030029296875,
+      "low": 1334.27001953125,
+      "close": 1338.22998046875,
+      "volume": 102884088.0
+    },
+    {
+      "time": 1797819300,
+      "open": 1338.280029296875,
+      "high": 1342.1500244140625,
+      "low": 1336.52001953125,
+      "close": 1337.1400146484375,
+      "volume": 70430208.0
+    },
+    {
+      "time": 1797820200,
+      "open": 1337.1400146484375,
+      "high": 1339.56005859375,
+      "low": 1333.3499755859375,
+      "close": 1334.97998046875,
+      "volume": 52112228.0
+    },
+    {
+      "time": 1797821100,
+      "open": 1334.949951171875,
+      "high": 1339.9300537109375,
+      "low": 1333.699951171875,
+      "close": 1333.77001953125,
+      "volume": 34663240.0
+    },
+    {
+      "time": 1797822000,
+      "open": 1333.6400146484375,
+      "high": 1342.4200439453125,
+      "low": 1333.5899658203125,
+      "close": 1341.25,
+      "volume": 33881800.0
+    },
+    {
+      "time": 1797822900,
+      "open": 1341.1500244140625,
+      "high": 1343.949951171875,
+      "low": 1339.199951171875,
+      "close": 1343.949951171875,
+      "volume": 31839114.0
+    },
+    {
+      "time": 1797823800,
+      "open": 1344.02001953125,
+      "high": 1348.72998046875,
+      "low": 1340.6099853515625,
+      "close": 1346.3900146484375,
+      "volume": 39348608.0
+    },
+    {
+      "time": 1797830100,
+      "open": 1347.5,
+      "high": 1348.699951171875,
+      "low": 1338.3599853515625,
+      "close": 1338.6099853515625,
+      "volume": 39668848.0
+    },
+    {
+      "time": 1797831000,
+      "open": 1338.6199951171875,
+      "high": 1339.4200439453125,
+      "low": 1335.56005859375,
+      "close": 1335.5999755859375,
+      "volume": 31178914.0
+    },
+    {
+      "time": 1797831900,
+      "open": 1335.5400390625,
+      "high": 1338.0400390625,
+      "low": 1333.530029296875,
+      "close": 1333.9000244140625,
+      "volume": 30250976.0
+    },
+    {
+      "time": 1797832800,
+      "open": 1333.81005859375,
+      "high": 1335.77001953125,
+      "low": 1332.77001953125,
+      "close": 1332.8900146484375,
+      "volume": 30598814.0
+    },
+    {
+      "time": 1797833700,
+      "open": 1332.6500244140625,
+      "high": 1333.93994140625,
+      "low": 1329.9300537109375,
+      "close": 1333.0699462890625,
+      "volume": 35245464.0
+    },
+    {
+      "time": 1797834600,
+      "open": 1333.3199462890625,
+      "high": 1333.510009765625,
+      "low": 1331.68994140625,
+      "close": 1332.7900390625,
+      "volume": 24162024.0
+    },
+    {
+      "time": 1797835500,
+      "open": 1332.56005859375,
+      "high": 1333.27001953125,
+      "low": 1329.8800048828125,
+      "close": 1329.9000244140625,
+      "volume": 37810788.0
+    },
+    {
+      "time": 1797836400,
+      "open": 1330.1099853515625,
+      "high": 1332.8399658203125,
+      "low": 1329.9599609375,
+      "close": 1329.97998046875,
+      "volume": 53881928.0
+    },
+    {
+      "time": 1797903900,
+      "open": 1324.72998046875,
+      "high": 1334.8199462890625,
+      "low": 1320.2099609375,
+      "close": 1333.8900146484375,
+      "volume": 121014264.0
+    },
+    {
+      "time": 1797904800,
+      "open": 1333.72998046875,
+      "high": 1333.72998046875,
+      "low": 1324.4000244140625,
+      "close": 1325.510009765625,
+      "volume": 76160352.0
+    },
+    {
+      "time": 1797905700,
+      "open": 1325.4100341796875,
+      "high": 1325.4100341796875,
+      "low": 1319.3699951171875,
+      "close": 1320.81005859375,
+      "volume": 60469204.0
+    },
+    {
+      "time": 1797906600,
+      "open": 1320.949951171875,
+      "high": 1323.7099609375,
+      "low": 1318.030029296875,
+      "close": 1319.219970703125,
+      "volume": 40692080.0
+    },
+    {
+      "time": 1797907500,
+      "open": 1318.8699951171875,
+      "high": 1320.22998046875,
+      "low": 1313.260009765625,
+      "close": 1314.9000244140625,
+      "volume": 42743736.0
+    },
+    {
+      "time": 1797908400,
+      "open": 1314.719970703125,
+      "high": 1323.1600341796875,
+      "low": 1313.739990234375,
+      "close": 1317.6199951171875,
+      "volume": 37221496.0
+    },
+    {
+      "time": 1797909300,
+      "open": 1317.4100341796875,
+      "high": 1318.7099609375,
+      "low": 1309.4200439453125,
+      "close": 1309.5799560546875,
+      "volume": 40913992.0
+    },
+    {
+      "time": 1797910200,
+      "open": 1309.469970703125,
+      "high": 1309.8800048828125,
+      "low": 1303.72998046875,
+      "close": 1305.6099853515625,
+      "volume": 40797872.0
+    },
+    {
+      "time": 1797916500,
+      "open": 1303.449951171875,
+      "high": 1303.449951171875,
+      "low": 1293.1500244140625,
+      "close": 1294.6300048828125,
+      "volume": 57019896.0
+    },
+    {
+      "time": 1797917400,
+      "open": 1294.489990234375,
+      "high": 1311.97998046875,
+      "low": 1294.4200439453125,
+      "close": 1306.1500244140625,
+      "volume": 53621212.0
+    },
+    {
+      "time": 1797918300,
+      "open": 1305.989990234375,
+      "high": 1307.010009765625,
+      "low": 1298.31005859375,
+      "close": 1298.949951171875,
+      "volume": 33189400.0
+    },
+    {
+      "time": 1797919200,
+      "open": 1298.9599609375,
+      "high": 1300.3199462890625,
+      "low": 1295.5699462890625,
+      "close": 1295.9599609375,
+      "volume": 37062876.0
+    },
+    {
+      "time": 1797920100,
+      "open": 1296.1400146484375,
+      "high": 1304.739990234375,
+      "low": 1293.5899658203125,
+      "close": 1293.5899658203125,
+      "volume": 37822516.0
+    },
+    {
+      "time": 1797921000,
+      "open": 1293.6099853515625,
+      "high": 1297.6400146484375,
+      "low": 1292.739990234375,
+      "close": 1292.739990234375,
+      "volume": 32798096.0
+    },
+    {
+      "time": 1797921900,
+      "open": 1292.52001953125,
+      "high": 1292.760009765625,
+      "low": 1279.5,
+      "close": 1283.760009765625,
+      "volume": 72483008.0
+    },
+    {
+      "time": 1797922800,
+      "open": 1283.3599853515625,
+      "high": 1284.5,
+      "low": 1277.25,
+      "close": 1280.3499755859375,
+      "volume": 92020552.0
     }
   ]
 }

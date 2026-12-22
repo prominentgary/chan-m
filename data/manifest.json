@@ -9,17 +9,12 @@
         "15m",
         "30m",
         "60m",
-        "day",
-        "week"
+        "day"
       ],
-      "a0Period": "30m",
+      "a0Period": "1m",
       "presets": [
         {
           "id": "default",
-          "name": ""
-        },
-        {
-          "id": "preset_e7qfo47k",
           "name": ""
         }
       ]
@@ -33,22 +28,13 @@
         "15m",
         "30m",
         "60m",
-        "day",
-        "week"
+        "day"
       ],
       "a0Period": "1m",
       "presets": [
         {
           "id": "default",
           "name": ""
-        },
-        {
-          "id": "preset_hk04i5jn",
-          "name": "1分钟同级别分解"
-        },
-        {
-          "id": "preset_gy4eorr1",
-          "name": "5分钟同级别分解"
         }
       ]
     },
@@ -69,10 +55,6 @@
         {
           "id": "default",
           "name": ""
-        },
-        {
-          "id": "preset_pt00ci61",
-          "name": ""
         }
       ]
     },
@@ -84,18 +66,12 @@
         "5m",
         "15m",
         "30m",
-        "60m",
-        "day",
-        "week"
+        "60m"
       ],
       "a0Period": "1m",
       "presets": [
         {
           "id": "default",
-          "name": ""
-        },
-        {
-          "id": "preset_64ou40pm",
           "name": ""
         }
       ]
